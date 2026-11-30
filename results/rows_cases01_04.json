@@ -1,0 +1,222 @@
+[
+ {
+  "case": 1,
+  "label": "Zheng et al. (2010), Test A",
+  "quantity": "a0",
+  "measured": -45.895808535047934,
+  "full_slip": -47.137540788166426,
+  "no_slip": -47.13764147025252,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 1,
+  "label": "Zheng et al. (2010), Test A",
+  "quantity": "a2",
+  "measured": -26.26567549813703,
+  "full_slip": -23.930345648091897,
+  "no_slip": 9.969761399171391,
+  "bedded": -0.19621774895134816,
+  "alpha_derived": true
+ },
+ {
+  "case": 1,
+  "label": "Zheng et al. (2010), Test A",
+  "quantity": "M2",
+  "measured": 81.925,
+  "full_slip": 74.29187345396856,
+  "no_slip": null,
+  "bedded": 45.497190231429514,
+  "alpha_derived": true
+ },
+ {
+  "case": 1,
+  "label": "Zheng et al. (2010), Test A, section D",
+  "quantity": "dDv He=3",
+  "measured": 1.0170160000000001,
+  "full_slip": 1.0271364362481232,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 1,
+  "label": "Zheng et al. (2010), Test A, section D",
+  "quantity": "dDv He=6",
+  "measured": 2.475484,
+  "full_slip": 2.2898139608699326,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 1,
+  "label": "Zheng et al. (2010), Test A, section D",
+  "quantity": "dDv He=9",
+  "measured": 4.224528,
+  "full_slip": 3.5694392882610755,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 1,
+  "label": "Zheng et al. (2010), Test A, section D",
+  "quantity": "dDv He=12",
+  "measured": 5.828284,
+  "full_slip": 4.848950953812917,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 2,
+  "label": "Zheng et al. (2010), Test B",
+  "quantity": "M2",
+  "measured": 102.0843431922839,
+  "full_slip": 62.819485986943434,
+  "no_slip": 53.51729256288396,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 3,
+  "label": "Ng et al. (2015), CD68",
+  "quantity": "dDv He=3",
+  "measured": 1.9632606199770382,
+  "full_slip": 2.471321379985556,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 3,
+  "label": "Ng et al. (2015), CD68",
+  "quantity": "dDv He=6",
+  "measured": 4.925373134328359,
+  "full_slip": 5.589995214392445,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 3,
+  "label": "Ng et al. (2015), CD68",
+  "quantity": "dDv He=9",
+  "measured": 7.990815154994259,
+  "full_slip": 8.68475658235,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 3,
+  "label": "Ng et al. (2015), CD68",
+  "quantity": "dDh He=3",
+  "measured": -2.721010332950631,
+  "full_slip": -2.394999989818619,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 3,
+  "label": "Ng et al. (2015), CD68",
+  "quantity": "dDh He=6",
+  "measured": -6.6819747416762345,
+  "full_slip": -5.421431966552293,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 3,
+  "label": "Ng et al. (2015), CD68",
+  "quantity": "dDh He=9",
+  "measured": -9.368541905855338,
+  "full_slip": -8.44884534572425,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 3,
+  "label": "Ng et al. (2015), CD68",
+  "quantity": "crown heave",
+  "measured": 6.694211965029744,
+  "full_slip": 13.943620585038499,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 4,
+  "label": "Ng et al. (2015), CD51",
+  "quantity": "dDv He=3",
+  "measured": 2.721010332950631,
+  "full_slip": 3.2710043305994674,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 4,
+  "label": "Ng et al. (2015), CD51",
+  "quantity": "dDv He=6",
+  "measured": 6.6819747416762345,
+  "full_slip": 7.3985898608461325,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 4,
+  "label": "Ng et al. (2015), CD51",
+  "quantity": "dDv He=9",
+  "measured": 9.988518943742825,
+  "full_slip": 11.496697684986339,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 4,
+  "label": "Ng et al. (2015), CD51",
+  "quantity": "dDh He=3",
+  "measured": -4.064293915040184,
+  "full_slip": -3.194686433381791,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 4,
+  "label": "Ng et al. (2015), CD51",
+  "quantity": "dDh He=6",
+  "measured": -8.09414466130884,
+  "full_slip": -7.231928341896189,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 4,
+  "label": "Ng et al. (2015), CD51",
+  "quantity": "dDh He=9",
+  "measured": -12.123995407577494,
+  "full_slip": -11.268144697807722,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 4,
+  "label": "Ng et al. (2015), CD51",
+  "quantity": "crown heave",
+  "measured": 7.86806510560921,
+  "full_slip": 19.594826477337012,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ }
+]

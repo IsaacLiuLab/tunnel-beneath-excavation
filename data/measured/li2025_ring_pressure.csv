@@ -1,0 +1,56 @@
+# Source: Li, Z., S. Bai, J. Zheng, Y. Yu, and C. Zhu. 2025. Hazard Control Tunnelling Underground Eng. 7 (1): 35-47, 1g model test at 1:40 (loess-like material), earth pressure on the lining at 8 cells.
+# How obtained: B = 20 m rows digitized from the radar chart of Fig. 16 (the before polygon is the same in Figs. 14, 16 and 18); beta_table6 = after/before from Table 6 (B = 12 m rows: Table 6 only, no Fig. 16 values).
+# Fig. 16 caption says B = 12 m, but its h = 4 and 8 m polygons match the B = 20 m column of Table 6, so the record is filed as B = 20 m.
+# Scale: prototype (model x 40 for lengths and stresses, as reported by the source).
+# Columns: B_m pit width (m); h_m excavation depth (m); position cell position; theta_cw_from_crown_deg angle clockwise from the crown (deg);
+#   p_before_kPa earth pressure before excavation (kPa); p_after_fig_kPa after excavation (kPa); dp_fig_kPa change read from the figure (kPa, compression positive);
+#   beta_table6 ratio after/before from Table 6 (-).
+B_m,h_m,position,theta_cw_from_crown_deg,p_before_kPa,p_after_fig_kPa,dp_fig_kPa,beta_table6
+20,4,crown,0,292.3,235.0,-57.3,0.8
+20,4,R_shoulder,45,347.2,290.5,-56.7,
+20,4,R_wall,90,207.7,162.3,-45.4,0.78
+20,4,R_foot,135,436.9,374.8,-62.1,
+20,4,invert,180,400.0,311.5,-88.5,0.78
+20,4,L_foot,225,436.8,375.2,-61.6,
+20,4,L_wall,270,208.2,182.0,-26.2,0.87
+20,4,L_shoulder,315,346.9,290.5,-56.4,
+20,8,crown,0,292.3,174.7,-117.6,0.6
+20,8,R_shoulder,45,347.2,229.7,-117.5,
+20,8,R_wall,90,207.7,130.2,-77.5,0.63
+20,8,R_foot,135,436.9,265.9,-171.0,
+20,8,invert,180,400.0,253.2,-146.8,0.63
+20,8,L_foot,225,436.8,266.2,-170.6,
+20,8,L_wall,270,208.2,137.8,-70.4,0.66
+20,8,L_shoulder,315,346.9,229.7,-117.2,
+20,12,crown,0,292.3,72.6,-219.7,0.24
+20,12,R_shoulder,45,347.2,128.0,-219.2,
+20,12,R_wall,90,207.7,86.4,-121.3,0.42
+20,12,R_foot,135,436.9,157.9,-279.0,
+20,12,invert,180,400.0,153.3,-246.7,0.39
+20,12,L_foot,225,436.8,158.5,-278.3,
+20,12,L_wall,270,208.2,89.6,-118.6,0.43
+20,12,L_shoulder,315,346.9,128.3,-218.6,
+12,4,crown,0,292.3,,,0.86
+12,4,R_shoulder,45,347.2,,,
+12,4,R_wall,90,207.7,,,0.9
+12,4,R_foot,135,436.9,,,
+12,4,invert,180,400.0,,,0.94
+12,4,L_foot,225,436.8,,,
+12,4,L_wall,270,208.2,,,0.9
+12,4,L_shoulder,315,346.9,,,
+12,8,crown,0,292.3,,,0.73
+12,8,R_shoulder,45,347.2,,,
+12,8,R_wall,90,207.7,,,0.77
+12,8,R_foot,135,436.9,,,
+12,8,invert,180,400.0,,,0.76
+12,8,L_foot,225,436.8,,,
+12,8,L_wall,270,208.2,,,0.78
+12,8,L_shoulder,315,346.9,,,
+12,12,crown,0,292.3,,,0.25
+12,12,R_shoulder,45,347.2,,,
+12,12,R_wall,90,207.7,,,0.44
+12,12,R_foot,135,436.9,192.1,-244.8,
+12,12,invert,180,400.0,183.0,-217.0,0.46
+12,12,L_foot,225,436.8,192.4,-244.4,
+12,12,L_wall,270,208.2,,,0.46
+12,12,L_shoulder,315,346.9,,,

@@ -1,0 +1,57 @@
+{
+ "case": 2,
+ "label": "Zheng et al. (2010), Test B",
+ "type": "Centrifuge, 80g, dry sand, tunnel below the wall",
+ "sources": [
+  "Zheng, G., S. W. Wei, S. Y. Peng, Y. Diao, and C. W. W. Ng. 2010. Centrifuge modeling of the influence of basement excavation on existing tunnels. In Physical modelling in geotechnics, 549-554. London: Taylor & Francis (Test B: tunnel below the diaphragm wall; measured moment Fig. 4)."
+ ],
+ "excavation": {
+  "L": 80.0,
+  "B": 24.0,
+  "He": 12.0,
+  "stages": [
+   12.0
+  ],
+  "gamma": 15.0,
+  "e": -12.0
+ },
+ "tunnel": {
+  "D": 6.1,
+  "z0": 24.0,
+  "EI_L": 1394750410.215841,
+  "Ec": 70000000.0,
+  "t": 0.254,
+  "eta": 1.0
+ },
+ "soil": {
+  "Es": 93000.0,
+  "nu": 0.3,
+  "phi_cs_deg": 33.0
+ },
+ "wall": {
+  "toe_depth": 18.0,
+  "K_w": 0.4553609649849729,
+  "phi_cs_deg": 33.0,
+  "beta": 0.5,
+  "strip_width": 0.5,
+  "slice_height": 1.0
+ },
+ "sections": {
+  "A": 3.2
+ },
+ "derived": {
+  "alpha": 0.5775640458113033,
+  "Es": 93000.0,
+  "beta": 0.5,
+  "psi": 0.0
+ },
+ "measured": [
+  "bending moment at section A, 8 gauges, final stage (cos 2 theta amplitude 102 kN m/m)"
+ ],
+ "notes": {
+  "e": "tunnel axis below the side wall, 12 m from the excavation centerline; e = -12 m puts the excavated side at theta = 90 deg (toward +y), so the model angle equals the angle of the record (clockwise from the crown, excavated side on the right)",
+  "parameters": "alpha, Es and beta of Case 1; all other inputs as Case 1",
+  "alpha": "value of Case 1; the analysis scripts take the recomputed Case 1 alpha"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2"
+}

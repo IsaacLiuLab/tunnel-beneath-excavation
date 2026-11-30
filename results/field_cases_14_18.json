@@ -1,0 +1,395 @@
+{
+ "case14_alpha": 0.7979999891241537,
+ "case15_alpha": 0.8762313348729268,
+ "case16_alpha": 0.8909105221423315,
+ "case17_alpha": 0.2969180518909364,
+ "case18_alpha": 0.3218627410306519,
+ "case14_SB_dDv_full_slip_mm": 4.1204821471434245,
+ "case14_SB_dDv_no_slip_mm": 3.779525559494185,
+ "case14_SB_dDv_bedded_mm": 2.200781816533206,
+ "case14_SB_dDv_bedded_r": 0.5501954541333015,
+ "case14_SB_dDv_r": 1.0301205367858561,
+ "case14_SB_dDh_full_slip_mm": -3.217742380231715,
+ "case14_SB_dDh_no_slip_mm": -2.8658116977734474,
+ "case14_SB_dDh_bedded_mm": -1.4768021204659674,
+ "case14_SB_dDh_bedded_r": 0.4615006626456148,
+ "case14_SB_dDh_r": 1.0055444938224107,
+ "case14_SB_crown_heave_full_slip_mm": 16.98314733387369,
+ "case14_SB_crown_heave_r": 1.132209822258246,
+ "case14_NB_dDv_full_slip_mm": 3.965566654917869,
+ "case14_NB_dDv_no_slip_mm": 3.638404655475986,
+ "case14_NB_dDv_bedded_mm": 2.1219075449496163,
+ "case14_NB_dDv_bedded_r": 0.5304768862374041,
+ "case14_NB_dDv_r": 0.9913916637294673,
+ "case14_NB_dDh_full_slip_mm": -3.0259004053781258,
+ "case14_NB_dDh_no_slip_mm": -2.6896152998172984,
+ "case14_NB_dDh_bedded_mm": -1.372458749927798,
+ "case14_NB_dDh_bedded_r": 0.33474603656775564,
+ "case14_NB_dDh_r": 0.7380244891166161,
+ "case14_NB_crown_heave_full_slip_mm": 17.247228475511882,
+ "case14_NB_crown_heave_r": 1.014542851500699,
+ "case14_r_dDv_both_and_SB_dDh_min": 0.9913916637294673,
+ "case14_r_dDv_both_and_SB_dDh_max": 1.0301205367858561,
+ "case14_crown_heave_r_min": 1.014542851500699,
+ "case14_crown_heave_r_max": 1.132209822258246,
+ "case15_stage2_left_dDh_measured_mm": -3.507112228808028,
+ "case15_stage2_left_dDh_full_slip_mm": -3.937671499516873,
+ "case15_stage2_left_dDh_no_slip_mm": -3.3125131107409485,
+ "case15_stage2_left_dDh_bedded_mm": -2.3807039098335405,
+ "case15_stage2_left_dDh_r": 1.1227674629777047,
+ "case15_stage2_left_dDh_bedded_r": 0.6788217070095521,
+ "case15_stage2_right_dDh_measured_mm": -4.242535111838117,
+ "case15_stage2_right_dDh_full_slip_mm": -3.732035574853543,
+ "case15_stage2_right_dDh_no_slip_mm": -3.1390679846729457,
+ "case15_stage2_right_dDh_bedded_mm": -2.2560951287150055,
+ "case15_stage2_right_dDh_r": 0.8796711108977965,
+ "case15_stage2_right_dDh_bedded_r": 0.5317799544945975,
+ "case15_stage4_left_dDh_measured_mm": -9.71355074336435,
+ "case15_stage4_left_dDh_full_slip_mm": -9.791249398801098,
+ "case15_stage4_left_dDh_no_slip_mm": -8.24216580421826,
+ "case15_stage4_left_dDh_bedded_mm": -5.9161591954774515,
+ "case15_stage4_left_dDh_r": 1.0079989961950657,
+ "case15_stage4_left_dDh_bedded_r": 0.6090624686877738,
+ "case15_stage4_right_dDh_measured_mm": -9.40044755994698,
+ "case15_stage4_right_dDh_full_slip_mm": -9.442310621722756,
+ "case15_stage4_right_dDh_no_slip_mm": -7.951929732352072,
+ "case15_stage4_right_dDh_bedded_mm": -5.70440562004623,
+ "case15_stage4_right_dDh_r": 1.0044533051760371,
+ "case15_stage4_right_dDh_bedded_r": 0.6068227691999809,
+ "case16_dDh_measured_mm": -2.748805972383602,
+ "case16_dDh_full_slip_mm": -2.3695432716801306,
+ "case16_dDh_no_slip_mm": -1.9794640264965546,
+ "case16_dDh_bedded_mm": -1.4024506088251303,
+ "case16_dDh_r": 0.8620263836320913,
+ "case16_dDh_bedded_r": 0.5102035658082509,
+ "case16_dDv_measured_mm": 2.221104929825098,
+ "case16_dDv_full_slip_mm": 2.5766089901641056,
+ "case16_dDv_no_slip_mm": 2.1873582294011613,
+ "case16_dDv_bedded_mm": 1.5413543321459855,
+ "case16_dDv_r": 1.160057301015041,
+ "case16_dDv_bedded_r": 0.6939583589449599,
+ "case17_dDv_measured_min_mm": 7.1,
+ "case17_dDv_measured_max_mm": 8.1,
+ "case17_dDv_full_slip_min_mm": 5.259366133199411,
+ "case17_dDv_full_slip_max_mm": 6.923209804679752,
+ "case17_dDv_full_slip_mid_mm": 6.091287968939581,
+ "case17_dDv_no_slip_min_mm": 4.469417050674925,
+ "case17_dDv_no_slip_max_mm": 5.9101394361687145,
+ "case17_dDv_no_slip_mid_mm": 5.189778243421819,
+ "case17_dDv_bedded_min_mm": 3.213697980404064,
+ "case17_dDv_bedded_max_mm": 4.274251888515662,
+ "case17_dDv_bedded_mid_mm": 3.7439749344598625,
+ "case17_dDv_r": 0.8014852590709975,
+ "case17_dDv_bedded_r": 0.49262828084998195,
+ "case17_crown_heave_measured_min_mm": 16.2,
+ "case17_crown_heave_measured_max_mm": 16.8,
+ "case17_crown_heave_full_slip_min_mm": 20.17012438048038,
+ "case17_crown_heave_full_slip_max_mm": 21.003433868426576,
+ "case17_crown_heave_full_slip_mid_mm": 20.586779124453475,
+ "case17_crown_heave_r": 1.2476835833002107,
+ "case18_dDh_full_slip_mm": -4.06661965976004,
+ "case18_dDh_no_slip_mm": -3.667227826214184,
+ "case18_dDh_bedded_mm": -2.4704177409580956,
+ "case18_dDh_r": 0.8840477521217478,
+ "case18_dDh_bedded_r": 0.5370473349908904,
+ "case18_heave_full_slip_mm": 3.50659791007882,
+ "case18_heave_r": 1.131160616154458,
+ "field_convergence_n": 12,
+ "field_convergence_r_min": 0.7380244891166161,
+ "field_convergence_r_max": 1.160057301015041,
+ "field_convergence_r_bedded_min": 0.33474603656775564,
+ "field_convergence_r_bedded_max": 0.6939583589449599,
+ "case15_16_alpha_min": 0.8762313348729268,
+ "case15_16_alpha_max": 0.8909105221423315,
+ "case14_alpha_convergence_only_bedded": 1.7317495219068249,
+ "case14_alpha_convergence_only_full_slip": 0.8552666588540625,
+ "case15_alpha_convergence_only_bedded": 1.4498261619317103,
+ "case15_alpha_convergence_only_full_slip": 0.8762313348729268,
+ "case16_alpha_convergence_only_bedded": 1.4972545370156973,
+ "case16_alpha_convergence_only_full_slip": 0.8909105221423315,
+ "case17_alpha_convergence_only_bedded": 0.6027223028662368,
+ "case17_alpha_convergence_only_full_slip": 0.3704597789298014,
+ "case18_alpha_convergence_only_bedded": 0.5993191289853648,
+ "case18_alpha_convergence_only_full_slip": 0.36407845646139503,
+ "cases14_16_alpha_convergence_only_bedded_min": 1.4498261619317103,
+ "cases14_16_alpha_convergence_only_bedded_max": 1.7317495219068249,
+ "cases14_16_alpha_convergence_only_full_slip_min": 0.8552666588540625,
+ "cases14_16_alpha_convergence_only_full_slip_max": 0.8909105221423315,
+ "cases14_18_alpha_max": 0.8909105221423315,
+ "case18_q_kPa": 150.87999999999997,
+ "case18_unloading_not_transferred_kPa": 102.31734963329524,
+ "case18_pile_force_kN": 1517.3662950617684,
+ "case18_pile_shaft_friction_kPa": 15.093521646257239,
+ "records_by_case": {
+  "14": {
+   "alpha": 0.7979999891241537,
+   "records": [
+    {
+     "label": "York Mills SB",
+     "quantity": "dDv",
+     "type": "convergence",
+     "measured": 4.0,
+     "full_slip": 4.1204821471434245,
+     "no_slip": 3.779525559494185,
+     "bedded": 2.200781816533206,
+     "r": 1.0301205367858561,
+     "r_bedded": 0.5501954541333015,
+     "full_slip_alpha1": 5.1635115329586245,
+     "measured_range": [
+      4.0,
+      4.0
+     ]
+    },
+    {
+     "label": "York Mills SB",
+     "quantity": "dDh",
+     "type": "convergence",
+     "measured": -3.2,
+     "full_slip": -3.217742380231715,
+     "no_slip": -2.8658116977734474,
+     "bedded": -1.4768021204659674,
+     "r": 1.0055444938224107,
+     "r_bedded": 0.4615006626456148,
+     "full_slip_alpha1": -4.032258676799424,
+     "measured_range": [
+      -3.5,
+      -2.9
+     ]
+    },
+    {
+     "label": "York Mills SB",
+     "quantity": "crown heave",
+     "type": "heave",
+     "measured": 15.0,
+     "full_slip": 16.98314733387369,
+     "no_slip": null,
+     "bedded": null,
+     "r": 1.132209822258246,
+     "r_bedded": null,
+     "full_slip_alpha1": 21.282139806184173,
+     "measured_range": [
+      15.0,
+      15.0
+     ]
+    },
+    {
+     "label": "York Mills NB",
+     "quantity": "dDv",
+     "type": "convergence",
+     "measured": 4.0,
+     "full_slip": 3.965566654917869,
+     "no_slip": 3.638404655475986,
+     "bedded": 2.1219075449496163,
+     "r": 0.9913916637294673,
+     "r_bedded": 0.5304768862374041,
+     "full_slip_alpha1": 4.969381840807146,
+     "measured_range": [
+      4.0,
+      4.0
+     ]
+    },
+    {
+     "label": "York Mills NB",
+     "quantity": "dDh",
+     "type": "convergence",
+     "measured": -4.1,
+     "full_slip": -3.0259004053781258,
+     "no_slip": -2.6896152998172984,
+     "bedded": -1.372458749927798,
+     "r": 0.7380244891166161,
+     "r_bedded": 0.33474603656775564,
+     "full_slip_alpha1": -3.791855196262857,
+     "measured_range": [
+      -4.4,
+      -3.8
+     ]
+    },
+    {
+     "label": "York Mills NB",
+     "quantity": "crown heave",
+     "type": "heave",
+     "measured": 17.0,
+     "full_slip": 17.247228475511882,
+     "no_slip": null,
+     "bedded": null,
+     "r": 1.014542851500699,
+     "r_bedded": null,
+     "full_slip_alpha1": 21.613068559614405,
+     "measured_range": [
+      17.0,
+      17.0
+     ]
+    }
+   ]
+  },
+  "15": {
+   "alpha": 0.8762313348729268,
+   "records": [
+    {
+     "label": "Gangxia S2 left",
+     "quantity": "dDh",
+     "type": "convergence",
+     "measured": -3.507112228808028,
+     "full_slip": -3.937671499516873,
+     "no_slip": -3.3125131107409485,
+     "bedded": -2.3807039098335405,
+     "r": 1.1227674629777047,
+     "r_bedded": 0.6788217070095521,
+     "full_slip_alpha1": -4.49387204360584
+    },
+    {
+     "label": "Gangxia S2 right",
+     "quantity": "dDh",
+     "type": "convergence",
+     "measured": -4.242535111838117,
+     "full_slip": -3.732035574853543,
+     "no_slip": -3.1390679846729457,
+     "bedded": -2.2560951287150055,
+     "r": 0.8796711108977965,
+     "r_bedded": 0.5317799544945975,
+     "full_slip_alpha1": -4.259189812465189
+    },
+    {
+     "label": "Gangxia S4 left",
+     "quantity": "dDh",
+     "type": "convergence",
+     "measured": -9.71355074336435,
+     "full_slip": -9.791249398801098,
+     "no_slip": -8.24216580421826,
+     "bedded": -5.9161591954774515,
+     "r": 1.0079989961950657,
+     "r_bedded": 0.6090624686877738,
+     "full_slip_alpha1": -11.174274428591449
+    },
+    {
+     "label": "Gangxia S4 right",
+     "quantity": "dDh",
+     "type": "convergence",
+     "measured": -9.40044755994698,
+     "full_slip": -9.442310621722756,
+     "no_slip": -7.951929732352072,
+     "bedded": -5.70440562004623,
+     "r": 1.0044533051760371,
+     "r_bedded": 0.6068227691999809,
+     "full_slip_alpha1": -10.77604765537414
+    }
+   ]
+  },
+  "16": {
+   "alpha": 0.8909105221423315,
+   "records": [
+    {
+     "label": "Suzhou",
+     "quantity": "dDh",
+     "type": "convergence",
+     "measured": -2.748805972383602,
+     "full_slip": -2.3695432716801306,
+     "no_slip": -1.9794640264965546,
+     "bedded": -1.4024506088251303,
+     "r": 0.8620263836320913,
+     "r_bedded": 0.5102035658082509,
+     "full_slip_alpha1": -2.659687154645114
+    },
+    {
+     "label": "Suzhou",
+     "quantity": "dDv",
+     "type": "convergence",
+     "measured": 2.221104929825098,
+     "full_slip": 2.5766089901641056,
+     "no_slip": 2.1873582294011613,
+     "bedded": 1.5413543321459855,
+     "r": 1.160057301015041,
+     "r_bedded": 0.6939583589449599,
+     "full_slip_alpha1": 2.892107485685827
+    }
+   ]
+  },
+  "17": {
+   "alpha": 0.2969180518909364,
+   "records": [
+    {
+     "label": "Shenzhen",
+     "quantity": "dDv",
+     "type": "convergence",
+     "measured": 7.6,
+     "full_slip": 6.091287968939581,
+     "no_slip": 5.189778243421819,
+     "bedded": 3.7439749344598625,
+     "r": 0.8014852590709975,
+     "r_bedded": 0.49262828084998195,
+     "full_slip_alpha1": 20.515047603697152,
+     "measured_range": [
+      7.1,
+      8.1
+     ],
+     "ranges": {
+      "full_slip": [
+       5.259366133199411,
+       6.923209804679752
+      ],
+      "no_slip": [
+       4.469417050674925,
+       5.9101394361687145
+      ],
+      "bedded": [
+       3.213697980404064,
+       4.274251888515662
+      ]
+     }
+    },
+    {
+     "label": "Shenzhen",
+     "quantity": "crown heave",
+     "type": "heave",
+     "measured": 16.5,
+     "full_slip": 20.586779124453475,
+     "no_slip": null,
+     "bedded": null,
+     "r": 1.2476835833002107,
+     "r_bedded": null,
+     "full_slip_alpha1": 69.3348854788236,
+     "measured_range": [
+      16.2,
+      16.8
+     ],
+     "ranges": {
+      "full_slip": [
+       20.17012438048038,
+       21.003433868426576
+      ]
+     }
+    }
+   ]
+  },
+  "18": {
+   "alpha": 0.3218627410306519,
+   "records": [
+    {
+     "label": "Hangzhou",
+     "quantity": "axis heave",
+     "type": "heave",
+     "measured": 3.1,
+     "full_slip": 3.50659791007882,
+     "no_slip": null,
+     "bedded": null,
+     "r": 1.131160616154458,
+     "r_bedded": null,
+     "full_slip_alpha1": 10.89469970599945
+    },
+    {
+     "label": "Hangzhou",
+     "quantity": "dDh",
+     "type": "convergence",
+     "measured": -4.6,
+     "full_slip": -4.06661965976004,
+     "no_slip": -3.667227826214184,
+     "bedded": -2.4704177409580956,
+     "r": 0.8840477521217478,
+     "r_bedded": 0.5370473349908904,
+     "full_slip_alpha1": -12.634639370615327
+    }
+   ]
+  }
+ },
+ "note": "Values at alpha of the case (mm). r = full slip / measured; r_bedded = bedded ring model / measured at the same alpha. Measured ranges (Cases 14 and 17) enter through their midpoints; Case 17 computed ranges are for Es = 52 and 78 MPa and enter through their midpoints."
+}

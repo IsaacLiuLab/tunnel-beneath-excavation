@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Analytical solution for shield tunnel response to overlying excavation: code and data"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Muchun
+    affiliation: "Department of Civil and Environmental Engineering, School of Engineering and Applied Science, University of Virginia, Charlottesville, VA 22903, USA"
+  - family-names: Fan
+    given-names: Meng
+    affiliation: "China Renewable Energy Engineering Institute, No. A57 Andingmenwai Street, Dongcheng District, Beijing 100011, China"
+  - family-names: Liu
+    given-names: Zhen (Leo)
+    affiliation: "Department of Civil and Environmental Engineering, School of Engineering and Applied Science, University of Virginia, Charlottesville, VA 22903, USA"
+license: MIT
+repository-code: "https://github.com/IsaacLiuLab/tunnel-beneath-excavation"
+abstract: >-
+  Python code, case inputs, digitized or transcribed measurements, archived finite element results and scripts that
+  compute the numbers of Tables 1 and 2 and the data plotted in Figs. 3-12 of the paper "Analytical solution for shield tunnel response to
+  overlying excavation" (Liu, Fan, and Liu), submitted to the Canadian Geotechnical Journal.
+keywords:
+  - shield tunnel
+  - overlying excavation
+  - analytical solution
+  - soil-tunnel interaction
+  - internal forces
+  - earth pressure
+  - tunnel heave
+preferred-citation:
+  type: article
+  title: "Analytical solution for shield tunnel response to overlying excavation"
+  authors:
+    - family-names: Liu
+      given-names: Muchun
+    - family-names: Fan
+      given-names: Meng
+    - family-names: Liu
+      given-names: Zhen (Leo)
+  journal: "Canadian Geotechnical Journal"
+  status: submitted

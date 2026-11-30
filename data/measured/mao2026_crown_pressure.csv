@@ -1,0 +1,9 @@
+# Source: Mao, J., D. Yuan, S. Li, C. Yang, M. Liu, R. Chen, and G. Ren. 2026. Tunn. Undergr. Space Technol. 170: 107389, centrifuge test S at 80 g (saturated dense sand), tunnel D = 15.4 m.
+# How obtained: read from Table 4 (earth pressure at the crown of rings 16, 12 and 8). Excavation only: increment 1320-1920 s, pore pressure constant over that interval (Table 5); with dewatering: increment 1200-1920 s.
+# Scale: prototype (80 g; stresses equal in model and prototype).
+# Columns: ring ring number; x_m distance from the excavation center (m); dp_excavation_kPa change in crown earth pressure due to excavation (kPa, compression positive);
+#   dp_excavation_dewatering_kPa change including dewatering (kPa).
+ring,x_m,dp_excavation_kPa,dp_excavation_dewatering_kPa
+16,0.0,-55.0,-83.0
+12,8.0,-28.0,-45.0
+8,16.0,-20.0,-26.0

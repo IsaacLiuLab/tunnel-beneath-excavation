@@ -1,0 +1,46 @@
+{
+ "case": 11,
+ "label": "Yao et al. (2018)",
+ "type": "1g model, 1:15, sand-based material",
+ "sources": [
+  "Yao, A., J. Zhang, H. Guo, and Y. Guo. 2018. Influence of unloading-loading of foundation on shield tunnel underneath. Rock Soil Mech. 39 (7): 2318-2327 (geometry Fig. 2; cells Fig. 3; ring pressures Fig. 6 and Table 4; prototype moduli Table 5; Poisson's ratio Table 2)."
+ ],
+ "excavation": {
+  "L": 15.0,
+  "B": 15.0,
+  "He": 9.0,
+  "stages": [
+   9.0
+  ],
+  "gamma": 20.73,
+  "e": 0.0
+ },
+ "tunnel": {
+  "D": 6.0,
+  "z0": 15.0,
+  "t": 0.3,
+  "Ec": 34500000.0,
+  "eta": 1.0
+ },
+ "soil": {
+  "Es": 58200.0,
+  "nu": 0.26,
+  "Es_loading": 19400.0
+ },
+ "derived": {
+  "alpha": 1.0,
+  "psi": 0.0
+ },
+ "measured": [
+  "change in earth pressure at 16 cells around the ring after excavation (stage 9), Fig. 6"
+ ],
+ "notes": {
+  "geometry": "Fig. 2 (model mm x 15): box 3000 x 1000 x 2000 mm -> 45 x 15 x 30 m; pit 1000 mm between the walls -> B = 15 m, over the full box length (L = 15 m); He 600 mm -> 9 m; crown 200 mm below the pit base -> axis 15 m; PMMA tube 400/360 mm -> D = 6 m, t = 0.3 m",
+  "gamma": "q = 20.73 x 9 = 186.6 kPa (text)",
+  "Es": "model-material modulus not reported: prototype unloading modulus of the silty clay around the tunnel, 58.2 MPa (Table 5); nu 0.26 (Table 2)",
+  "lining": "C50 lining 34.5 GPa, t = 0.3 m (similarity stated by the source), eta = 1",
+  "free_field": "half-space (Mindlin) free field; diaphragm walls, anchors and the slope are not modeled",
+  "alpha": "alpha = 1"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2"
+}

@@ -1,0 +1,39 @@
+# Source: Cheng, X., T. Hong, Z. Lu, and X. Cheng. 2021. Appl. Sci. 11 (22): 10938, 1g model test at 1:20 (soft-soil material), twin tunnels with 16 cells per ring.
+# How obtained: before_fig, after_fig, dp_fig digitized from the radar chart of Fig. 10 (scale set from the eight "before" values of Table 2, 2.346 px/kPa); before_table, after_table, dp_table read from Table 2 (4 cells per tunnel).
+# Right-tunnel crown "after" reads 72.0 kPa in Fig. 10 but 55.21 kPa in Table 2 (inconsistency in the source).
+# Scale: prototype values as reported by the source.
+# Columns: tunnel L (left) or R (right); point cell number; angle_ccw_from_crown_deg angle counterclockwise from the crown as drawn in Fig. 10 (deg);
+#   before_fig, after_fig earth pressure before and after excavation (kPa); dp_fig change (kPa, compression positive); before_table, after_table, dp_table the same from Table 2 (kPa).
+tunnel,point,angle_ccw_from_crown_deg,before_fig,after_fig,dp_fig,before_table,after_table,dp_table
+L,1,0.0,184.2,54.1,-130.2,182.41,58.27,-124.14
+L,2,22.5,170.9,54.6,-116.4,,,
+L,3,45.0,149.2,40.1,-109.1,,,
+L,4,67.5,124.5,47.1,-77.4,,,
+L,5,90.0,110.6,52.0,-58.6,107.17,52.51,-54.66
+L,6,112.5,125.1,47.0,-78.1,,,
+L,7,135.0,185.4,55.2,-130.2,,,
+L,8,157.5,205.5,57.7,-147.8,,,
+L,9,180.0,228.9,78.0,-150.9,229.91,83.47,-146.44
+L,10,202.5,211.4,68.8,-142.6,,,
+L,11,225.0,185.4,56.9,-128.5,,,
+L,12,247.5,120.0,51.3,-68.7,,,
+L,13,270.0,106.4,56.9,-49.4,106.84,53.86,-52.98
+L,14,292.5,134.5,55.3,-79.2,,,
+L,15,315.0,157.1,56.9,-100.2,,,
+L,16,337.5,170.3,54.9,-115.4,,,
+R,1,0.0,183.7,72.0,-111.7,185.41,55.21,-130.2
+R,2,22.5,177.3,57.8,-119.6,,,
+R,3,45.0,159.4,53.9,-105.5,,,
+R,4,67.5,131.7,48.4,-83.3,,,
+R,5,90.0,102.9,45.8,-57.1,99.81,48.03,-51.78
+R,6,112.5,140.9,47.7,-93.1,,,
+R,7,135.0,160.1,57.5,-102.5,,,
+R,8,157.5,202.7,67.6,-135.1,,,
+R,9,180.0,225.1,88.9,-136.2,226.2,91.75,-134.45
+R,10,202.5,216.5,73.1,-143.4,,,
+R,11,225.0,181.2,50.9,-130.2,,,
+R,12,247.5,155.6,56.5,-99.1,,,
+R,13,270.0,98.7,42.4,-56.3,100.24,44.57,-55.67
+R,14,292.5,145.6,44.3,-101.2,,,
+R,15,315.0,163.0,57.5,-105.5,,,
+R,16,337.5,173.1,74.0,-99.1,,,

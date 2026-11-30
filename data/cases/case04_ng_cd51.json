@@ -1,0 +1,68 @@
+{
+ "case": 4,
+ "label": "Ng et al. (2015), CD51",
+ "type": "Centrifuge, 60g, dry sand",
+ "sources": [
+  "Ng, C. W. W., J. Shi, D. Masin, H. Sun, and G. H. Lei. 2015. Can. Geotech. J. 52 (11): 1811-1829 (density, secant shear-modulus ratio CD51/CD68, phi_cs Table 4; convergence Fig. 8; crown heave Fig. 5).",
+  "Ng, C. W. W., J. Shi, and Y. Hong. 2013. Can. Geotech. J. 50 (8): 874-888 (geometry and loading modulus of the companion test CD68)."
+ ],
+ "excavation": {
+  "L": 18.0,
+  "B": 18.0,
+  "He": 9.0,
+  "stages": [
+   3.0,
+   6.0,
+   9.0
+  ],
+  "gamma": 14.58,
+  "e": 0.0
+ },
+ "tunnel": {
+  "D": 6.0,
+  "z0": 15.0,
+  "EI_L": 1008633349.247037,
+  "Ec": 35000000.0,
+  "t": 0.23,
+  "eta": 1.0
+ },
+ "soil": {
+  "Es": 37662.857142857145,
+  "nu": 0.3,
+  "M_source": 50700.0,
+  "phi_cs_deg": 30.0
+ },
+ "wall": {
+  "toe_depth": 13.5,
+  "K_w": 0.5,
+  "phi_cs_deg": 30.0,
+  "beta": 0.5,
+  "strip_width": 0.5,
+  "slice_height": 1.0
+ },
+ "derived": {
+  "alpha": 0.8974610637659808,
+  "beta": 0.5,
+  "psi": 0.0,
+  "longitudinal_input": {
+   "model": "displacement-input beam, Eqs. (29)-(31)",
+   "z_b_m": 45.0,
+   "z_b_rule": "reported rigid base or stiff stratum",
+   "source": "as Case 3"
+  }
+ },
+ "measured": [
+  "vertical and horizontal convergence at the excavation center, three stages (percent of D = 6 m)",
+  "crown heave along the tunnel, final stage (maximum 7.9 mm at x = 0)"
+ ],
+ "notes": {
+  "geometry": "as Case 3 (Ng et al. 2015)",
+  "gamma": "Ng et al. (2015): density 1486 kg/m3",
+  "Es": "0.65 x the CD68 constrained modulus (78 MPa), 0.65 being the secant shear-modulus ratio CD51/CD68 computed by Ng et al. (2015); converted with (1 + nu)(1 - 2 nu)/(1 - nu)",
+  "nu": "assumed 0.3",
+  "lining": "as Case 3",
+  "wall": "as Case 3",
+  "alpha": "derived from the six convergence values (one equal weight per response type)"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2"
+}

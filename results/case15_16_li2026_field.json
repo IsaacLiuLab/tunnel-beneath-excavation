@@ -1,0 +1,168 @@
+{
+ "case15_z0_m": 20.97,
+ "case15_stage2_left_dDh_measured_mm": -3.507112228808028,
+ "case15_stage2_right_dDh_measured_mm": -4.242535111838117,
+ "case15_stage4_left_dDh_measured_mm": -9.71355074336435,
+ "case15_stage4_right_dDh_measured_mm": -9.40044755994698,
+ "case16_z0_m": 14.37,
+ "records": [
+  {
+   "case": 15,
+   "label": "Gangxia S2 left",
+   "quantity": "dDh",
+   "type": "convergence",
+   "measured": -3.507112228808028,
+   "full_slip": -4.49387204360584,
+   "no_slip": -3.780409326746272,
+   "bedded": -2.716981024398992
+  },
+  {
+   "case": 15,
+   "label": "Gangxia S2 right",
+   "quantity": "dDh",
+   "type": "convergence",
+   "measured": -4.242535111838117,
+   "full_slip": -4.259189812465189,
+   "no_slip": -3.582464880839009,
+   "bedded": -2.574771112291014
+  },
+  {
+   "case": 15,
+   "label": "Gangxia S4 left",
+   "quantity": "dDh",
+   "type": "convergence",
+   "measured": -9.71355074336435,
+   "full_slip": -11.174274428591449,
+   "no_slip": -9.40638102769237,
+   "bedded": -6.751823359906921
+  },
+  {
+   "case": 15,
+   "label": "Gangxia S4 right",
+   "quantity": "dDh",
+   "type": "convergence",
+   "measured": -9.40044755994698,
+   "full_slip": -10.77604765537414,
+   "no_slip": -9.075148783061131,
+   "bedded": -6.510159352921905
+  },
+  {
+   "case": 16,
+   "label": "Suzhou",
+   "quantity": "dDh",
+   "type": "convergence",
+   "measured": -2.748805972383602,
+   "full_slip": -2.659687154645114,
+   "no_slip": -2.2218438073181903,
+   "bedded": -1.5741767259103887
+  },
+  {
+   "case": 16,
+   "label": "Suzhou",
+   "quantity": "dDv",
+   "type": "convergence",
+   "measured": 2.221104929825098,
+   "full_slip": 2.892107485685827,
+   "no_slip": 2.455194068357529,
+   "bedded": 1.7300888179427512
+  }
+ ],
+ "details": {
+  "case15_stage2_left": {
+   "full_slip": {
+    "dDv_mm": 4.694387596489246,
+    "dDh_mm": -4.49387204360584,
+    "Mmax": 51.643526788961
+   },
+   "no_slip": {
+    "dDv_mm": 3.978871285900097,
+    "dDh_mm": -3.780409326746272,
+    "Mmax": 43.49282919291661
+   },
+   "bedded": {
+    "dDv_mm": 2.860775732999674,
+    "dDh_mm": -2.716981024398992,
+    "Mmax": 32.01882627100372,
+    "k_r": 25100.722878262237
+   },
+   "lambda": 55.90062111801243
+  },
+  "case15_stage2_right": {
+   "full_slip": {
+    "dDv_mm": 4.454959498006133,
+    "dDh_mm": -4.259189812465189,
+    "Mmax": 51.22700801853635
+   },
+   "no_slip": {
+    "dDv_mm": 3.7761531147883964,
+    "dDh_mm": -3.582464880839009,
+    "Mmax": 43.139660862163026
+   },
+   "bedded": {
+    "dDv_mm": 2.7151635045446443,
+    "dDh_mm": -2.574771112291014,
+    "Mmax": 31.781019992056137,
+    "k_r": 25100.722878262237
+   },
+   "lambda": 55.90062111801243
+  },
+  "case15_stage4_left": {
+   "full_slip": {
+    "dDv_mm": 11.734045851729258,
+    "dDh_mm": -11.174274428591449,
+    "Mmax": 121.76263008526959
+   },
+   "no_slip": {
+    "dDv_mm": 9.964588950262518,
+    "dDh_mm": -9.40638102769237,
+    "Mmax": 102.73339767216943
+   },
+   "bedded": {
+    "dDv_mm": 7.1553449431259635,
+    "dDh_mm": -6.751823359906921,
+    "Mmax": 75.03910178257009,
+    "k_r": 25100.722878262237
+   },
+   "lambda": 55.90062111801243
+  },
+  "case15_stage4_right": {
+   "full_slip": {
+    "dDv_mm": 11.34125240135287,
+    "dDh_mm": -10.77604765537414,
+    "Mmax": 123.41631009492482
+   },
+   "no_slip": {
+    "dDv_mm": 9.635077589397849,
+    "dDh_mm": -9.075148783061131,
+    "Mmax": 104.14133438516123
+   },
+   "bedded": {
+    "dDv_mm": 6.916806983730217,
+    "dDh_mm": -6.510159352921905,
+    "Mmax": 76.2188612234277,
+    "k_r": 25100.722878262237
+   },
+   "lambda": 55.90062111801243
+  },
+  "case16_center": {
+   "full_slip": {
+    "dDv_mm": 2.892107485685827,
+    "dDh_mm": -2.659687154645114,
+    "Mmax": 40.720519579580284
+   },
+   "no_slip": {
+    "dDv_mm": 2.455194068357529,
+    "dDh_mm": -2.2218438073181903,
+    "Mmax": 34.22076520373273
+   },
+   "bedded": {
+    "dDv_mm": 1.7300888179427512,
+    "dDh_mm": -1.5741767259103887,
+    "Mmax": 24.751854782499027,
+    "k_r": 50069.32471445636
+   },
+   "lambda": 77.68328413885521
+  }
+ },
+ "note": "Responses at alpha = 1 (mm). Case 15 measured values from the ring shapes of Li et al. (2026) Fig. 11 (R0 = 3.0 m, magnification 350); Case 16 measured values at the pit center of Fig. 13 of Li et al. (2026)."
+}

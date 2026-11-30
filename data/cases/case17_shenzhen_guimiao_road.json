@@ -1,0 +1,105 @@
+{
+ "case": 17,
+ "label": "Meng et al. (2020, 2022), Wu et al. (2023), Shenzhen",
+ "type": "Field, jet-grouted piles",
+ "sources": [
+  "Meng, F.-Y., R.-P. Chen, H.-N. Wu, S.-W. Xie, and Y. Liu. 2020. Tunn. Undergr. Space Technol. 103: 103504 (lining p. 2; unit weights Table 1; section K2+784 Fig. 5(b) and Table 3; measured convergence Fig. 12(b) and heave Fig. 10(b)).",
+  "Meng, F.-Y., R.-P. Chen, S.-W. Xie, H.-N. Wu, Y. Liu, and X.-T. Lin. 2022. Tunn. Undergr. Space Technol. 123: 104417 (elevations Section 2 and Fig. 3; hardening-soil parameters Table 3; lining modulus reduced to 0.70 for the joints).",
+  "Wu, H.-N., G.-Z. Lan, Y. Liu, R.-P. Chen, F.-Y. Meng, and X.-P. Xu. 2023. Tunn. Undergr. Space Technol. 132: 104908 (lining of Shenzhen Metro Line 11, p. 4 and Fig. 2: outer and inner diameters 6.7 and 6.0 m, thickness 0.35 m; also Wu et al. 2021, GAUCSS, p. 699. Meng et al. 2020 give 6.2 and 5.7 m, which do not match 0.35 m segments)."
+ ],
+ "elevations": {
+  "ground": 3.7,
+  "base": -13.4,
+  "crown": -19.6,
+  "water_table": 0.7,
+  "rock": -76.3
+ },
+ "excavation": {
+  "L": 300.0,
+  "B": 49.7,
+  "He": 17.1,
+  "q": 298.05,
+  "e": -11.75,
+  "x0": 0.0
+ },
+ "tunnel": {
+  "D": 6.7,
+  "z0": 26.65,
+  "Ec": 34500000.0,
+  "t": 0.35,
+  "eta": 0.7
+ },
+ "soil": {
+  "Es": 52000.0,
+  "Es_range": [
+   52000.0,
+   78000.0
+  ],
+  "nu": 0.3,
+  "layers": [
+   {
+    "name": "fill",
+    "bottom_elevation": -1.4,
+    "gamma": 17.5
+   },
+   {
+    "name": "gravelly clay (layer 8)",
+    "bottom_elevation": -19.3,
+    "gamma": 17.4,
+    "E_ur_ref": 43350.0,
+    "m": 0.72,
+    "c": 8.0,
+    "phi_deg": 32.0,
+    "K0": 0.59
+   },
+   {
+    "name": "completely weathered granite (layer 9-1)",
+    "bottom_elevation": -52.4,
+    "gamma": 19.5,
+    "E_ur_ref": 73100.0,
+    "m": 0.74,
+    "c": 35.0,
+    "phi_deg": 30.0,
+    "K0": 0.49
+   },
+   {
+    "name": "strongly weathered granite (layer 9-2)",
+    "bottom_elevation": -76.3,
+    "gamma": 20.5,
+    "E_ur_ref": 135000.0,
+    "m": 0.74,
+    "c": 45.0,
+    "phi_deg": 35.0,
+    "K0": 0.52
+   }
+  ],
+  "p_ref": 100.0,
+  "gamma_w": 10.0
+ },
+ "derived": {
+  "alpha": 0.2969180518909364,
+  "psi": 0.0,
+  "longitudinal_input": {
+   "model": "displacement-input beam, Eqs. (29)-(31)",
+   "z_b_m": 80.0,
+   "z_b_rule": "reported rigid base or stiff stratum",
+   "source": "Meng et al. (2020, 2022): base of the strongly weathered granite at El. -76.3 (ground El. +3.7), water table El. +0.7, unit weights of the layers"
+  }
+ },
+ "measured": [
+  "vertical convergence 7.1-8.1 mm at the end of excavation, before the road structure (Meng et al. 2020, Fig. 12(b), day 0-7)",
+  "crown heave 16.2-16.8 mm at the end of excavation, before the road structure (Meng et al. 2020, Fig. 10(b), day 259-267)"
+ ],
+ "notes": {
+  "geometry": "Guimiao Road excavation, section K2+784 of the left line: ground El. +3.7, final base El. -13.4 (He = 17.1 m), cover 23.3 m (crown El. -19.6), so z0 = 23.3 + 6.7/2 = 26.65 m; pit from -26.8 to +22.9 m about the dashed centerline of Meng et al. (2020) Fig. 5(b) (B = 49.7 m); collinear length 3.1 km, modeled as a plane section with L = 300 m",
+  "e": "left line 13.7 m left of the dashed centerline, pit center at -1.95 m: e = -13.7 + 1.95 = -11.75 m",
+  "q": "total stress removed: fill 17.5 kN/m3 over 5.1 m (to El. -1.4) and gravelly clay 17.4 kN/m3 over 12.0 m: q = 17.5 x 5.1 + 17.4 x 12.0 = 298.05 kPa (alpha multiplies q)",
+  "Es": "hardening-soil unloading modulus E_ur = E_ur_ref ((c cot phi + K0 sigma_v')/(c cot phi + p_ref))^m before excavation (Meng et al. 2022, Table 3; water table El. +0.7): layer 9-1 at the axis gives 77.8 MPa and the layer 8 parameters at the axis stress (17.4 kN/m3 below the fill) give 52.2 MPa; the calculations use 52 and 78 MPa",
+  "ring": "D = 6.7 m, inner diameter 6.0 m, t = 0.35 m (Shenzhen Metro Line 11: Wu et al. 2023, p. 4 and Fig. 2; Wu et al. 2021, p. 699). Meng et al. (2020, 2022) give 6.2 and 5.7 m with 0.35-m segments, which is inconsistent (6.2 - 2 x 0.35 = 5.5 m). Ec = 34.5 GPa (Meng et al. 2020); eta = 0.7 (Meng et al. 2022 reduce the lining modulus to 24.15/34.5 = 0.70)",
+  "bedded_ring": "Eq. (33) with I = t^3/12 of the lining (Ec, t), as printed; the ring rigidity is (EI)_r = eta Ec t^3/12",
+  "heave": "crown heave = free-field heave of the axis above the strongly weathered granite base at El. -76.3 (Eq. 31 with the hardening-soil E_ur profile of the layers) + full-slip radial displacement of the crown, as stated in Sections 3.4 and 6.3 and Appendix A",
+  "ranges": "results are given for Es = 52 and 78 MPa; r and alpha use the midpoints of the computed and measured ranges",
+  "alpha": "derived from the vertical convergence and the crown heave (one equal weight per response type: convergence, heave)"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI in kN m2 (EI_ring and EA per meter of tunnel)"
+}

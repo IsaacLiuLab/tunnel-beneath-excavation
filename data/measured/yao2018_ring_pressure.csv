@@ -1,0 +1,22 @@
+# Source: Yao, A., J. Zhang, H. Guo, and Y. Guo. 2018. Rock Soil Mech. 39 (7): 2318-2327, 1g model test at 1:15 (sand-based material), 16 cells on the ring.
+# How obtained: marker centers of the vector radar chart of Fig. 6 (p. 2321); agrees with Table 4 within 3.3 kPa (crown, invert, cells 5 and 13).
+# Cell 1 = crown, 5 = left springline, 9 = invert, 13 = right springline (Fig. 3a); angle clockwise from the crown on the figure.
+# Scale: prototype earth pressure as reported by the source.
+# Columns: theta_cw_from_crown_deg angle (deg); cell cell number; initial_kPa before excavation (kPa); after_excavation_kPa after excavation, stage 9 (kPa); after_loading_kPa after reloading, stage 17 (kPa).
+theta_cw_from_crown_deg,cell,initial_kPa,after_excavation_kPa,after_loading_kPa
+0.0,1,130.14,35.37,84.06
+22.5,16,134.74,51.54,90.26
+45.0,15,122.42,66.38,87.41
+67.5,14,91.53,56.52,90.48
+90.0,13,78.29,41.56,64.86
+112.5,12,106.35,63.58,67.36
+135.0,11,146.46,77.54,95.93
+157.5,10,169.37,65.79,83.83
+180.0,9,184.04,69.73,84.24
+202.5,8,167.32,65.25,83.17
+225.0,7,145.19,82.76,102.1
+247.5,6,112.33,65.06,73.96
+270.0,5,91.13,50.6,79.33
+292.5,4,129.27,70.36,100.16
+315.0,3,138.4,50.68,96.18
+337.5,2,136.47,34.6,90.75

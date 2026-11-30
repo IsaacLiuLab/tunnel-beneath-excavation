@@ -1,0 +1,90 @@
+{
+ "case": 1,
+ "label": "Zheng et al. (2010), Test A",
+ "type": "Centrifuge, 80g, dry sand",
+ "sources": [
+  "Zheng, G., S. W. Wei, S. Y. Peng, Y. Diao, and C. W. W. Ng. 2010. Centrifuge modeling of the influence of basement excavation on existing tunnels. In Physical modelling in geotechnics, 549-554. London: Taylor & Francis (geometry Fig. 1 and text; sections Fig. 2; measured pressure, moment and convergence Fig. 3)."
+ ],
+ "excavation": {
+  "L": 80.0,
+  "B": 24.0,
+  "He": 12.0,
+  "stages": [
+   3.0,
+   6.0,
+   9.0,
+   12.0
+  ],
+  "gamma": 15.0,
+  "e": 0.0
+ },
+ "tunnel": {
+  "D": 6.1,
+  "z0": 24.0,
+  "EI_L": 1394750410.215841,
+  "Ec": 70000000.0,
+  "t": 0.254,
+  "eta": 1.0,
+  "inner_diameter": 5.588
+ },
+ "soil": {
+  "Es": 93000.0,
+  "nu": 0.3,
+  "phi_cs_deg": 33.0
+ },
+ "wall": {
+  "toe_depth": 18.0,
+  "K_w": 0.4553609649849729,
+  "phi_cs_deg": 33.0,
+  "beta": 0.5,
+  "strip_width": 0.5,
+  "slice_height": 1.0
+ },
+ "n1_beam": {
+  "x0": 0.0,
+  "x1": 74.6,
+  "fix": [
+   [
+    "rot",
+    "start"
+   ]
+  ],
+  "element_length": 0.25
+ },
+ "sections": {
+  "A": 3.2,
+  "D": 8.0,
+  "E": 40.0
+ },
+ "derived": {
+  "alpha": 0.5775639731236811,
+  "Es": 93000.0,
+  "beta": 0.5,
+  "psi": 0.0,
+  "longitudinal_input": {
+   "model": "displacement-input beam, Eqs. (29)-(31)",
+   "z_b_m": null,
+   "z_b_rule": "depth where the stress relief at alpha = 1 is 20% of the initial effective overburden stress",
+   "source": "Zheng et al. (2010): dry sand; depth of the soil below the tunnel is not in the case file"
+  }
+ },
+ "measured": [
+  "change in earth pressure at section A, 8 cells, final stage (a0 -45.9 kPa, a2 -26.3 kPa)",
+  "bending moment at section A, 8 gauges, final stage (cos 2 theta amplitude 81.9 kN m/m)",
+  "vertical convergence at sections D and E, four stages (percent of the inner diameter)"
+ ],
+ "notes": {
+  "geometry": "Fig. 1: excavation 300 mm x 500 mm in the half model (symmetry face at the excavation center), depth 150 mm in four 37.5 mm steps; at 80g: 24 m x 80 m, He = 3, 6, 9, 12 m",
+  "D, z0, e": "text: D = 76.2 mm (6.1 m), axis 300 mm (24 m) below the surface, under the excavation center",
+  "gamma": "text: unloading stress 180 kPa for He = 12 m, i.e. 15.0 kN/m3",
+  "Es": "not reported by the source; Es and alpha are derived together from the measured earth pressure, bending moment, and convergence: 1.5 x 62 MPa on the modulus grid of the derivation, 62 MPa being the value interpolated from Ng et al. (2015) for the same sand",
+  "nu": "assumed 0.3",
+  "lining": "aluminum tube E = 70 GPa, wall 3.175 mm (0.254 m at 80g), continuous, eta = 1; EI_L = 80^4 E I of the model tube",
+  "inner_diameter": "D0 of the measured convergence: inner diameter 69.85 mm of the model tube = 5.588 m at 80g",
+  "wall": "diaphragm wall toe 225 mm below the surface (18 m); friction of Eq. (32) on the inner face between the current base and the toe, K_w = 1 - sin(phi_cs), delta = 2 phi_cs/3; applied as 0.5 m wide strips in 1 m slices along the four walls; beta = 0.5 is the wall friction factor adopted together with alpha and Es",
+  "n1_beam": "n = 1 pressure order: Pasternak beam of finite length with the constants of the Pasternak beam (half tunnel 0-74.6 m), slope fixed at the symmetry plane, force input",
+  "sections": "Fig. 2: A at 40 mm (3.2 m), D at 100 mm (8 m), E at 500 mm (40 m, beneath the end wall)",
+  "alpha": "derived from the measured earth pressure, bending moment, and convergence (one equal weight per response type: pressure a0, pressure a2, moment a2, convergence at D, convergence at E)"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2"
+}

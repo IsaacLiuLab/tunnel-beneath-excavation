@@ -1,0 +1,61 @@
+{
+ "case": 12,
+ "label": "Yin et al. (2023), Changsha",
+ "type": "Field",
+ "sources": [
+  "Yin, Q., X. Tan, Z. Hu, and M. Huang. 2023. Adv. Civ. Eng. 2023: 8897139 (excavation stages, tunnel, soil modulus, longitudinal rigidity, arch-crown heave of the up line, Fig. 6)."
+ ],
+ "excavation": {
+  "L": 89.0,
+  "B": 52.8,
+  "He": 10.5,
+  "stages": [
+   1.5,
+   7.5,
+   10.5
+  ],
+  "gamma": 19.7,
+  "e": 0.8
+ },
+ "tunnel": {
+  "D": 6.0,
+  "z0": 19.6,
+  "EI_L": 78000000.0,
+  "Ec": 34500000.0,
+  "t": 0.3,
+  "eta": 0.7
+ },
+ "soil": {
+  "Es": 60000.0,
+  "nu": 0.35
+ },
+ "derived": {
+  "alpha": 0.5063898363267096,
+  "alpha_final_stage": 0.5019441939719488,
+  "psi": 0.0,
+  "longitudinal_input": {
+   "model": "displacement-input beam, Eqs. (29)-(31)",
+   "z_b_m": 20.9,
+   "z_b_rule": "reported rigid base or stiff stratum",
+   "source": "Yin et al. (2023), Table 1: layer thicknesses 3.2 + 3.6 + 1.1 + 2.8 + 2.1 + 8.1 = 20.9 m to the top of the moderately weathered argillaceous siltstone (the column of average thicknesses sums to 33 m); water table not reported, taken at the surface as in the interface check"
+  }
+ },
+ "interface_check": {
+  "phi_deg": 30.0
+ },
+ "measured": [
+  "arch-crown heave of the up line along the tunnel at He = 1.5, 7.5 and 10.5 m (Fig. 6)"
+ ],
+ "notes": {
+  "geometry": "pit 89 m along and 52.8 m across the tunnel; three stages",
+  "z0": "axis depth 19.6 m from the text of the source (its parameter table gives 16.6 m)",
+  "e": "up line 0.8 m from the pit center line",
+  "Es": "60 MPa: modulus of the improved ground adopted by the source",
+  "EI_L": "longitudinal rigidity of the source (7.8e7 kN m2); Euler-Bernoulli beam",
+  "ring": "D = 6 m and t = 0.3 m (source, Section 2); Ec = 34.5 GPa and eta = 0.7 (not reported by the source)",
+  "alpha": "derived from the crown heave of all three stages; alpha_final_stage: derived from stage 3 only",
+  "phi_deg": "assumed for the interface check, K0 = 1 - sin phi, water table at the surface",
+  "gamma": "19.7 kN/m3, the equivalent unit weight of the soil given by the source (text and Table 3)"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2"
+}

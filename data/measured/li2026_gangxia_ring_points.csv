@@ -1,0 +1,30 @@
+# Source: Li, H., M. Huang, J. Yu, C. Zhang, Y. Li, and Y. Guo. 2026. Transp. Geotech. 66: 102448, Fig. 11 (p. 10):
+#   measured ring shapes of the left and right tunnels at section DK3+904 of the Gangxia site, Shenzhen, stages 2 and 4.
+# Digitized from the vector drawing of the figure (marker centers; axis scale from the tick marks every 2 m).
+# The figure plots the deformed ring magnified 350 times: the radial displacement of a point is
+#   u_r = (sqrt(x^2 + z^2) - R0)/350 with R0 = 3.0 m (outer radius; inferred, the plot does not state it; R0 = 2.7 m would
+#   make the horizontal convergence 1.7 mm smaller in magnitude).
+# Five points per ring (crown, both springlines, two lower points); no invert point, so only the horizontal convergence is used.
+# Prototype scale. Columns: panel (figure panel), stage (excavation stage of the source), tunnel (left or right),
+#   x_plot_m (horizontal plot coordinate, m, positive toward +y), z_plot_m (vertical plot coordinate, m, upward positive).
+panel,stage,tunnel,x_plot_m,z_plot_m
+a,2,left,-0.011997878228129366,3.8714838602456703
+a,2,left,-2.4216548098793504,0.008177975574171548
+a,2,left,-2.3200053375409686,-2.316403308546686
+a,2,left,1.6831559082914236,-1.8622322542121612
+a,2,left,2.346866324840361,0.1366639654320405
+b,2,right,-0.10336921416133471,3.5398285647472703
+b,2,right,-2.3592330013413045,0.10676593091114484
+b,2,right,-1.6929585284497382,-1.6381277061370483
+b,2,right,1.9881430752306084,-2.005645751953125
+b,2,right,2.1524857486586964,0.06493956784167931
+c,4,left,0.07639700648296355,5.45694271225527
+c,4,left,-1.0234315067888735,0.051883265483808394
+c,4,left,-2.5117491572736257,-2.7447306805346408
+c,4,left,1.457128060582173,-1.615320706654746
+c,4,left,1.4899910800428273,0.5120184840926187
+d,4,right,-0.248235642766379,5.364331054687498
+d,4,right,-1.4765159515013186,0.47916097985692563
+d,4,right,-1.4735531726515445,-1.358386230468752
+d,4,right,1.873703039697853,-2.233828919192396
+d,4,right,1.1564568577042538,-0.049698353962727815

@@ -1,0 +1,109 @@
+{
+ "case17_He_m": 17.1,
+ "case17_q_kPa": 298.05,
+ "case17_z0_m": 26.650000000000002,
+ "case17_rock_below_axis_m": 53.349999999999994,
+ "case17_E_axis_layer9_1_MPa": 78.20404313685556,
+ "case17_E_layer8_at_axis_MPa": 52.4955402705844,
+ "case17_Es_min_MPa": 52.0,
+ "case17_Es_max_MPa": 78.0,
+ "runs": {
+  "Es_52MPa": {
+   "full_slip": {
+    "dDv_mm": 23.316904312785866,
+    "dDh_mm": -22.655479903643702,
+    "ur_crown_mm": 11.69104413111132,
+    "Mmax": 296.64604439179175
+   },
+   "no_slip": {
+    "dDv_mm": 19.90495154649479,
+    "dDh_mm": -19.23249501835622,
+    "ur_crown_mm": 9.977676930880817,
+    "Mmax": 252.50355742767624
+   },
+   "bedded": {
+    "dDv_mm": 14.395392470396766,
+    "dDh_mm": -13.906539193199643,
+    "Mmax": 182.85620273760065,
+    "k_r": 9725.730242930134
+   },
+   "z_b": 80.0,
+   "axis_heave_layered_mm": 59.04710646183927,
+   "crown_heave_full_slip_mm": 70.73815059295059,
+   "lambda": 22.656756786121733
+  },
+  "Es_78MPa": {
+   "full_slip": {
+    "dDv_mm": 17.713190894608438,
+    "dDh_mm": -17.050872152563908,
+    "ur_crown_mm": 8.88451390285753,
+    "Mmax": 224.736480996271
+   },
+   "no_slip": {
+    "dDv_mm": 15.0526955912961,
+    "dDh_mm": -14.379917114277882,
+    "ur_crown_mm": 7.547767909418128,
+    "Mmax": 190.22704148192008
+   },
+   "bedded": {
+    "dDv_mm": 10.82351834096135,
+    "dDh_mm": -10.3360009267939,
+    "Mmax": 137.0065154788207,
+    "k_r": 15089.948245465901
+   },
+   "z_b": 80.0,
+   "axis_heave_layered_mm": 59.047106461839086,
+   "crown_heave_full_slip_mm": 67.93162036469661,
+   "lambda": 33.9851351791826
+  }
+ },
+ "records": [
+  {
+   "label": "Shenzhen",
+   "quantity": "dDv",
+   "type": "convergence",
+   "measured": 7.6,
+   "measured_range": [
+    7.1,
+    8.1
+   ],
+   "full_slip": 20.515047603697152,
+   "no_slip": 17.478823568895443,
+   "bedded": 12.609455405679057,
+   "ranges": {
+    "full_slip": [
+     17.713190894608438,
+     23.316904312785866
+    ],
+    "no_slip": [
+     15.0526955912961,
+     19.90495154649479
+    ],
+    "bedded": [
+     10.82351834096135,
+     14.395392470396766
+    ]
+   }
+  },
+  {
+   "label": "Shenzhen",
+   "quantity": "crown heave",
+   "type": "heave",
+   "measured": 16.5,
+   "measured_range": [
+    16.2,
+    16.8
+   ],
+   "full_slip": 69.3348854788236,
+   "no_slip": null,
+   "bedded": null,
+   "ranges": {
+    "full_slip": [
+     67.93162036469661,
+     70.73815059295059
+    ]
+   }
+  }
+ ],
+ "note": "Responses at alpha = 1 (mm) for Es = 52 and 78 MPa; record values are the midpoints of the ranges."
+}

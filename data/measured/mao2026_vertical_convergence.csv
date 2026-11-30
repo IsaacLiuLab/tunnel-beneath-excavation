@@ -1,0 +1,8 @@
+# Source: Mao, J., D. Yuan, S. Li, C. Yang, M. Liu, R. Chen, and G. Ren. 2026. Tunn. Undergr. Space Technol. 170: 107389, centrifuge test S at 80 g.
+# How obtained: change in vertical diameter read from the plot of Fig. 16(a) at x/L = 0 and 1.25 (model scale, mm), after dewatering and after excavation layer 5.
+# Scale: model readings in mm; prototype = model x 80. The excavation-only increment is (after layer 5 - after dewatering) x 80.
+# Columns: x_m distance from the excavation center, prototype (m); x_over_L x divided by the pit half-length (-);
+#   dDv_model_after_dewatering_mm and dDv_model_after_excavation_mm vertical diameter change at model scale (mm, elongation positive).
+x_m,x_over_L,dDv_model_after_dewatering_mm,dDv_model_after_excavation_mm
+0.0,0.0,0.012,0.105
+10.0,1.25,0.010,0.060

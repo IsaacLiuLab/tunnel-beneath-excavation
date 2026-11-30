@@ -1,0 +1,38 @@
+# Source: Huang, X., H. Huang, and D. Zhang. 2014. Proc. Inst. Civ. Eng. Geotech. Eng. 167 (1): 3-18,
+#   Fig. 11(a) (test 1, three stages) and Fig. 14(a) (tests 1-3 at the final stage): heave of the tunnel crown.
+# Values: digitized from the vector figures of the source (marker centers).
+# Scale: prototype (100g).
+# Columns: figure (11a or 14a); test (1-3); He_m excavation depth (m); x_m distance along the tunnel from the
+#   excavation center (m); w_crown_mm crown heave (mm, upward positive).
+# Test 1 at He = 11 m appears in both figures; the analysis uses Fig. 11(a).
+figure,test,He_m,x_m,w_crown_mm
+11a,1,3.8,0.00,10.92
+11a,1,3.8,5.51,10.27
+11a,1,3.8,11.97,6.81
+11a,1,3.8,19.97,2.84
+11a,1,3.8,43.45,-0.03
+11a,1,7.1,0.00,24.71
+11a,1,7.1,5.49,22.28
+11a,1,7.1,11.98,13.84
+11a,1,7.1,19.97,7.79
+11a,1,7.1,43.45,-0.03
+11a,1,11,0.00,31.06
+11a,1,11,5.51,29.74
+11a,1,11,11.97,19.98
+11a,1,11,19.97,9.97
+11a,1,11,43.45,-0.03
+14a,1,11,0.02,31.05
+14a,1,11,5.51,29.73
+14a,1,11,12.00,19.99
+14a,1,11,20.02,9.99
+14a,1,11,43.51,-0.01
+14a,2,11,-0.00,21.00
+14a,2,11,5.49,14.98
+14a,2,11,12.00,10.99
+14a,2,11,20.02,6.98
+14a,2,11,43.51,-0.01
+14a,3,11,0.02,14.98
+14a,3,11,5.51,10.99
+14a,3,11,12.00,6.97
+14a,3,11,20.02,4.97
+14a,3,11,43.51,-0.01

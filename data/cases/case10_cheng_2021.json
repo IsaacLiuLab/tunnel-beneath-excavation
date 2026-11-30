@@ -1,0 +1,66 @@
+{
+ "case": 10,
+ "label": "Cheng et al. (2021)",
+ "type": "1g model, 1:20, soft-soil material, twin tunnels",
+ "sources": [
+  "Cheng, X., T. Hong, Z. Lu, and X. Cheng. 2021. Characterization of underlying twin shield tunnels due to foundation-excavation unloading in soft soils: An experimental and numerical study. Appl. Sci. 11 (22): 10938 (geometry Section 3.1 and Fig. 1; unit weights and moduli Table 1; ring pressures Fig. 10 and Table 2)."
+ ],
+ "excavation": {
+  "L": 20.0,
+  "B": 35.0,
+  "He": 8.0,
+  "stages": [
+   2.0,
+   4.0,
+   6.0,
+   8.0
+  ],
+  "gamma": 19.262500000000003,
+  "e": 6.5
+ },
+ "tunnel": {
+  "D": 6.0,
+  "z0": 20.0,
+  "t": 0.3,
+  "Ec": 34500000.0,
+  "eta": 1.0,
+  "EI_L": 754790058.1425123,
+  "length": 30.0,
+  "e_left": -6.5,
+  "e_right": 6.5
+ },
+ "soil": {
+  "Es": 19700.0,
+  "nu": 0.31,
+  "Es_range": [
+   17800.0,
+   25000.0
+  ]
+ },
+ "derived": {
+  "alpha": 1.0,
+  "psi": 0.0
+ },
+ "model_box": {
+  "prototype_box": [
+   80.0,
+   30.0,
+   38.5
+  ],
+  "fe_case": "cheng38_slip_exc",
+  "note": "box 4.0 x 1.5 x 2.0 m at 1:20, soil 1925 mm -> 38.5 m; rigid rough base, smooth walls; excavated soil removed; model walls 400 mm high (= He), not embedded, so no wall friction; struts not modeled"
+ },
+ "measured": [
+  "change in earth pressure at 16 cells around each ring after excavation to 8 m, Fig. 10 (and 4 cells per ring, Table 2)"
+ ],
+ "notes": {
+  "geometry": "pit 35 m across the tunnels x 20 m along, He = 8 m in 4 layers; tunnel axes at y = +-6.5 m (Fig. 1 scale, centers 12.9 m apart), axis depth 20 m (cover 17 m); model tunnels 1.5 m long -> 30 m, free ends at the box walls",
+  "gamma": "Table 1 unit weights of backfill (1.5 m, 17.8 kN/m3) and silt (19.6 kN/m3), weighted over the excavated 8 m: q = 154.1 kPa",
+  "Es": "Table 1 prototype values of silt (19.6 MPa) and silty clay (19.8 MPa), 19.7 MPa used; nu 0.31",
+  "lining": "prototype C50 segments, Ec = 34.5 GPa, t = 0.3 m (gypsum tube scaled by similarity), eta = 1",
+  "e": "the model-box free field is computed for the right tunnel (e = +6.5 m); the left tunnel is its mirror image",
+  "beam": "n = 1 from a Pasternak beam with the constants of the beam, 30 m, free ends, force input, for both the half-space and the model-box free field",
+  "alpha": "alpha = 1"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2"
+}

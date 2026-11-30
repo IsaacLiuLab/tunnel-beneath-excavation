@@ -1,0 +1,76 @@
+{
+ "case": 8,
+ "label": "Mao et al. (2026), test S",
+ "type": "Centrifuge, 80g, saturated dense sand",
+ "sources": [
+  "Mao, J., D. Yuan, S. Li, C. Yang, M. Liu, R. Chen, and G. Ren. 2026. Centrifuge modelling of dewatering-excavation effects on overlying and adjacent large-diameter shield tunnels. Tunn. Undergr. Space Technol. 170: 107389 (geometry Fig. 9; ring stiffness tests; crown pressure Tables 4 and 5; vertical diameter Fig. 16(a))."
+ ],
+ "excavation": {
+  "L": 16.0,
+  "B": 16.0,
+  "He": 10.0,
+  "stages": [
+   10.0
+  ],
+  "gamma": 19.7,
+  "e": 0.0
+ },
+ "tunnel": {
+  "D": 15.4,
+  "z0": 33.1,
+  "t": 0.65,
+  "Ec": 36000000.0,
+  "eta": 0.59,
+  "zeta": 1.0,
+  "EI_L": 29545706093.211884,
+  "length": 66.0
+ },
+ "soil": {
+  "Es": 93000.0,
+  "nu": 0.3,
+  "Es_range": [
+   60000.0,
+   140000.0
+  ]
+ },
+ "derived": {
+  "alpha": 1.0,
+  "psi": 0.0
+ },
+ "model_box": {
+  "prototype_box": [
+   72.0,
+   64.0,
+   60.0
+  ],
+  "fe_case": "mao_slip_exc",
+  "Ec": 21240000.0,
+  "note": "box 900 x 800 mm in plan, soil 750 mm at 80g -> 72 x 64 x 60 m (quarter model 36 x 32 x 60 m); rough rigid base 1.2 D below the invert, smooth walls; excavated soil removed"
+ },
+ "sections": {
+  "crown_pressure": [
+   0.0,
+   8.0,
+   16.0
+  ],
+  "convergence": [
+   0.0,
+   10.0
+  ]
+ },
+ "measured": [
+  "change in crown earth pressure at x = 0, 8 and 16 m due to excavation (-55, -28, -20 kPa; with dewatering -83, -45, -26 kPa), Table 4",
+  "change in vertical diameter at x = 0 and 10 m due to excavation (7.4 and 4.0 mm), Fig. 16(a)"
+ ],
+ "notes": {
+  "geometry": "Fig. 9 (model mm x 80): pit 200 x 200 mm -> 16 x 16 m, excavation 125 mm -> 10 m in 5 layers, tunnel D 192.5 mm -> 15.4 m, crown cover 25.4 m, axis 33.1 m; tunnel 825 mm long -> 66 m, centered under the pit, free ends",
+  "gamma": "saturated unit weight from Dr 92.5 %, e 0.62, Gs 2.64 (19.7 kN/m3); the unloading is gamma He = 197 kPa",
+  "Es": "not reported: 93 MPa of the sand of Zheng et al. (2010) (Case 1) assumed, range 60-140 MPa",
+  "Ec, t": "C60 lining 36 GPa, t = 0.65 m",
+  "eta": "measured ring stiffness of the grooved model ring, 0.59 of the intact ring",
+  "zeta": "longitudinal rigidity of the intact tube (zeta = 1) in the half-space calculation; the model-box free field and the box finite element analysis multiply the lining modulus by 0.59 throughout, i.e. also K_0 and (EI)_L",
+  "alpha": "alpha = 1; increments after dewatering (excavation stage only)",
+  "beam": "force input, Pasternak beam with the constants of the beam, finite length 66 m with free ends"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2"
+}

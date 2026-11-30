@@ -1,0 +1,56 @@
+{
+ "description": "Q_F (Eqs. 35-37) with the springs of Zhang et al. (2023) and the parameter set of Li et al. (2026)",
+ "li_lambda_min": 12.0840664215997,
+ "li_lambda_max": 72.50439852959819,
+ "qf_no_slip_radial_min": 1.5135021318219133,
+ "qf_no_slip_radial_max": 1.5393374343968051,
+ "qf_no_slip_radial_continuous_min": 1.513015721536337,
+ "qf_no_slip_radial_continuous_max": 1.5393374343968051,
+ "qf_no_slip_radial_tangential_min": 1.7136088541477945,
+ "qf_no_slip_radial_tangential_max": 1.8741911412826937,
+ "qf_no_slip_radial_tangential_continuous_min": 1.7136088541477945,
+ "qf_no_slip_radial_tangential_continuous_max": 1.8741911412826942,
+ "qf_full_slip_radial_min": 1.761462146773769,
+ "qf_full_slip_radial_max": 1.8302509878069118,
+ "qf_full_slip_radial_continuous_min": 1.761462146773769,
+ "qf_full_slip_radial_continuous_max": 1.830250987806912,
+ "qf_full_slip_radial_tangential_min": 1.9910345188704275,
+ "qf_full_slip_radial_tangential_max": 2.228387428917277,
+ "qf_full_slip_radial_tangential_continuous_min": 1.9910345188704275,
+ "qf_full_slip_radial_tangential_continuous_max": 2.228387428917277,
+ "points": [
+  {
+   "Es": 35000.0,
+   "lam": 12.0840664215997,
+   "full_slip_radial": 1.761462146773769,
+   "no_slip_radial": 1.5160245100472551,
+   "full_slip_radial_tangential": 1.9910345188704275,
+   "no_slip_radial_tangential": 1.7136088541477945
+  },
+  {
+   "Es": 70000.0,
+   "lam": 24.1681328431994,
+   "full_slip_radial": 1.777547437570835,
+   "no_slip_radial": 1.5135021318219133,
+   "full_slip_radial_tangential": 2.085297413313077,
+   "no_slip_radial_tangential": 1.7755374702377207
+  },
+  {
+   "Es": 140000.0,
+   "lam": 48.3362656863988,
+   "full_slip_radial": 1.8066160373553848,
+   "no_slip_radial": 1.5250732156770015,
+   "full_slip_radial_tangential": 2.1775188498250238,
+   "no_slip_radial_tangential": 1.8381745793429352
+  },
+  {
+   "Es": 210000.0,
+   "lam": 72.50439852959819,
+   "full_slip_radial": 1.8302509878069118,
+   "no_slip_radial": 1.5393374343968051,
+   "full_slip_radial_tangential": 2.228387428917277,
+   "no_slip_radial_tangential": 1.8741911412826937
+  }
+ ],
+ "runtime_s": 0.0010001659393310547
+}

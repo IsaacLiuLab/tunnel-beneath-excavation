@@ -1,0 +1,142 @@
+{
+ "case14_E_axis_MPa": 124.86111111111113,
+ "case14_E_crown_level_MPa": 86.0714285714287,
+ "case14_E_invert_level_MPa": 142.91666666666663,
+ "case14_He_m": 8.800000000000011,
+ "case14_z0_m": 13.400000000000006,
+ "case14_axis_to_shale_m": 33.5,
+ "case14_q_kPa": 198.00000000000026,
+ "tunnels": {
+  "SB": {
+   "full_slip": {
+    "dDv_mm": 5.1635115329586245,
+    "dDh_mm": -4.032258676799424,
+    "ur_crown_mm": 2.4049590044470084,
+    "Mmax": 8.514698563631006
+   },
+   "no_slip": {
+    "dDv_mm": 4.736247632838203,
+    "dDh_mm": -3.591242777984025,
+    "ur_crown_mm": 2.208474562214549,
+    "Mmax": 7.7093790560927316
+   },
+   "bedded": {
+    "dDv_mm": 2.7578719881295712,
+    "dDh_mm": -1.8506292488635672,
+    "Mmax": 4.731781627643927,
+    "k_r": 40857.44915212391
+   },
+   "axis_heave_layered_mm": 18.877180801737165,
+   "z_b": 46.900000000000006,
+   "axis_heave_halfspace_mm": 114.60818567236228,
+   "crown_heave_full_slip_mm": 21.282139806184173,
+   "lambda": 307.23209980244843
+  },
+  "NB": {
+   "full_slip": {
+    "dDv_mm": 4.969381840807146,
+    "dDh_mm": -3.791855196262857,
+    "ur_crown_mm": 2.301470422149725,
+    "Mmax": 8.108063926866835
+   },
+   "no_slip": {
+    "dDv_mm": 4.559404392309984,
+    "dDh_mm": -3.370445283801683,
+    "ur_crown_mm": 2.1142296571216623,
+    "Mmax": 7.336855405723893
+   },
+   "bedded": {
+    "dDv_mm": 2.659032047454687,
+    "dDh_mm": -1.7198731436502182,
+    "Mmax": 4.536590877491566,
+    "k_r": 40857.44915212391
+   },
+   "axis_heave_layered_mm": 19.311598137464678,
+   "z_b": 46.900000000000006,
+   "axis_heave_halfspace_mm": 117.20777320883988,
+   "crown_heave_full_slip_mm": 21.613068559614405,
+   "lambda": 307.23209980244843
+  }
+ },
+ "records": [
+  {
+   "label": "York Mills SB",
+   "quantity": "dDv",
+   "type": "convergence",
+   "measured": 4.0,
+   "measured_range": [
+    4.0,
+    4.0
+   ],
+   "full_slip": 5.1635115329586245,
+   "no_slip": 4.736247632838203,
+   "bedded": 2.7578719881295712
+  },
+  {
+   "label": "York Mills SB",
+   "quantity": "dDh",
+   "type": "convergence",
+   "measured": -3.2,
+   "measured_range": [
+    -3.5,
+    -2.9
+   ],
+   "full_slip": -4.032258676799424,
+   "no_slip": -3.591242777984025,
+   "bedded": -1.8506292488635672
+  },
+  {
+   "label": "York Mills SB",
+   "quantity": "crown heave",
+   "type": "heave",
+   "measured": 15.0,
+   "measured_range": [
+    15.0,
+    15.0
+   ],
+   "full_slip": 21.282139806184173,
+   "no_slip": null,
+   "bedded": null
+  },
+  {
+   "label": "York Mills NB",
+   "quantity": "dDv",
+   "type": "convergence",
+   "measured": 4.0,
+   "measured_range": [
+    4.0,
+    4.0
+   ],
+   "full_slip": 4.969381840807146,
+   "no_slip": 4.559404392309984,
+   "bedded": 2.659032047454687
+  },
+  {
+   "label": "York Mills NB",
+   "quantity": "dDh",
+   "type": "convergence",
+   "measured": -4.1,
+   "measured_range": [
+    -4.4,
+    -3.8
+   ],
+   "full_slip": -3.791855196262857,
+   "no_slip": -3.370445283801683,
+   "bedded": -1.7198731436502182
+  },
+  {
+   "label": "York Mills NB",
+   "quantity": "crown heave",
+   "type": "heave",
+   "measured": 17.0,
+   "measured_range": [
+    17.0,
+    17.0
+   ],
+   "full_slip": 21.613068559614405,
+   "no_slip": null,
+   "bedded": null
+  }
+ ],
+ "note": "Responses at alpha = 1 (mm). Measured convergence and heave from Lo and Ramsay (1991) and Abdel-Meguid et al. (2002); the measured value of a range is its midpoint."
+}

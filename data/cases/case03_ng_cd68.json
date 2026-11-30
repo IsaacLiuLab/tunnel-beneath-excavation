@@ -1,0 +1,68 @@
+{
+ "case": 3,
+ "label": "Ng et al. (2015), CD68",
+ "type": "Centrifuge, 60g, dry sand",
+ "sources": [
+  "Ng, C. W. W., J. Shi, and Y. Hong. 2013. Can. Geotech. J. 50 (8): 874-888 (same test: geometry, loading modulus, eq. 3; crown heave Fig. 7).",
+  "Ng, C. W. W., J. Shi, D. Masin, H. Sun, and G. H. Lei. 2015. Can. Geotech. J. 52 (11): 1811-1829 (density, wall, phi_cs Table 4; convergence Fig. 8; crown heave Fig. 5)."
+ ],
+ "excavation": {
+  "L": 18.0,
+  "B": 18.0,
+  "He": 9.0,
+  "stages": [
+   3.0,
+   6.0,
+   9.0
+  ],
+  "gamma": 15.13,
+  "e": 0.0
+ },
+ "tunnel": {
+  "D": 6.0,
+  "z0": 15.0,
+  "EI_L": 1008633349.247037,
+  "Ec": 35000000.0,
+  "t": 0.23,
+  "eta": 1.0
+ },
+ "soil": {
+  "Es": 57942.857142857145,
+  "nu": 0.3,
+  "M_source": 78000.0,
+  "phi_cs_deg": 30.0
+ },
+ "wall": {
+  "toe_depth": 13.5,
+  "K_w": 0.5,
+  "phi_cs_deg": 30.0,
+  "beta": 0.5,
+  "strip_width": 0.5,
+  "slice_height": 1.0
+ },
+ "derived": {
+  "alpha": 0.8950675919585096,
+  "beta": 0.5,
+  "psi": 0.0,
+  "longitudinal_input": {
+   "model": "displacement-input beam, Eqs. (29)-(31)",
+   "z_b_m": 45.0,
+   "z_b_rule": "reported rigid base or stiff stratum",
+   "source": "Ng et al. (2015): soil 750 mm deep at 60g = 45.0 m; Ng et al. (2013): invert 4.5D above the container base; dry sand"
+  }
+ },
+ "measured": [
+  "vertical and horizontal convergence at the excavation center, three stages (percent of D = 6 m)",
+  "crown heave along the tunnel, final stage (maximum 6.7 mm at x = 3.6 m)"
+ ],
+ "notes": {
+  "geometry": "Ng et al. (2013): 18 m square basement, He = 9 m in three stages, D = 6 m, axis 15 m below the surface, under the center",
+  "gamma": "Ng et al. (2015): density 1542 kg/m3",
+  "Es": "Ng et al. (2013) eq. (3): average loading modulus 78 MPa from settlement during spin-up, a one-dimensional (constrained) modulus M; E = M (1 + nu)(1 - 2 nu)/(1 - nu)",
+  "nu": "assumed 0.3",
+  "lining": "equivalent concrete lining E = 35 GPa, t = 0.23 m (as stated by the source), eta = 1; EI_L of a tube with outer and inner diameters 6.0 and 5.16 m",
+  "wall": "diaphragm walls penetrate 4.5 m below the final base (toe 13.5 m); phi_cs = 30 deg (Ng et al. 2015, Table 4); K_w = 1 - sin(phi_cs) = 0.5, delta = 2 phi_cs/3; beta = 0.5 as for Case 1; the drag strips run along the full wall length (the source walls arch over the tunnel)",
+  "alpha": "derived from the six convergence values (one equal weight per response type)"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2"
+}

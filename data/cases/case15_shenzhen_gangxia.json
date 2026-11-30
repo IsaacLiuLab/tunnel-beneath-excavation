@@ -1,0 +1,65 @@
+{
+ "case": 15,
+ "label": "Li et al. (2026), Shenzhen",
+ "type": "Field, grouted",
+ "sources": [
+  "Li, H., M. Huang, J. Yu, C. Zhang, Y. Li, and Y. Guo. 2026. Transp. Geotech. 66: 102448, Section 'Case study', pp. 9-11, Fig. 10 (geometry), Fig. 11 (measured ring shapes)."
+ ],
+ "excavation": {
+  "L": 140.0,
+  "B": 32.0,
+  "He": 13.77,
+  "stages": {
+   "stage 2": 5.4,
+   "stage 4": 13.77
+  },
+  "gamma": 19.0,
+  "e": {
+   "left": -8.2,
+   "right": 9.4
+  },
+  "x0": 10.0,
+  "crown_clearance": 4.2
+ },
+ "tunnel": {
+  "D": 6.0,
+  "z0": 20.97,
+  "twin": true,
+  "Ec": 34500000.0,
+  "t": 0.3,
+  "eta": 0.7
+ },
+ "soil": {
+  "Es": 112500.0,
+  "nu": 0.3
+ },
+ "derived": {
+  "alpha": 0.8762313348729268,
+  "psi": 0.0
+ },
+ "measured": [
+  "ring shapes of both tunnels at section DK3+904, stages 2 and 4 (Fig. 11, magnified 350 times): horizontal convergence"
+ ],
+ "measured_reading": {
+  "R0": 3.0,
+  "magnification": 350.0
+ },
+ "numerics": {
+  "n_gauss": 80,
+  "n_theta": 360
+ },
+ "notes": {
+  "geometry": "Gangxia site: pit 32 m wide, collinear with the tunnels; south section DK3+824 to DK3+964 (140 m) modeled as one pit, the measured section DK3+904 lies 10 m from its center (x0 = 10 m); He in layers 1.4/4/3.1/5.27 m: stage 2 He = 5.4 m, stage 4 He = 13.77 m",
+  "z0": "crown 4.2 m below the final base: z0 = 13.77 + 4.2 + 3.0 = 20.97 m (both stages)",
+  "e": "clear horizontal distances 4.8 m (left tunnel to wall), 11.4 m (between tunnels), 3.6 m (right tunnel to wall) across Fig. 10(b): axes at y = -16 + 4.8 + 3 = -8.2 m and 16 - 3.6 - 3 = 9.4 m from the pit centerline; each tunnel analyzed alone",
+  "Es": "value of the source (three times a compression modulus already tripled for jet grouting); grouting, isolation walls, uplift piles and struts are not modeled",
+  "gamma": "not given by the source: 19 kN/m3 assumed",
+  "nu": "not given by the source: 0.3 assumed",
+  "ring": "D = 6.0 m, t = 0.3 m (source); Ec = 34.5 GPa and eta = 0.7 (not reported by the source)",
+  "bedded_ring": "Eq. (33) with I = t^3/12 of the lining (Ec, t), as printed; the ring rigidity is (EI)_r = eta Ec t^3/12",
+  "measured_reading": "u_r = (r - R0)/350 of the digitized markers with R0 = 3.0 m (outer radius, inferred); horizontal convergence = sum of the two springline values",
+  "numerics": "base integral with 80 Gauss points in each direction and 360 ring samples",
+  "alpha": "derived from the four horizontal convergence values"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI in kN m2 (EI_ring and EA per meter of tunnel)"
+}

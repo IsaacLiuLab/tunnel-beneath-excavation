@@ -1,0 +1,81 @@
+{
+ "case": 6,
+ "label": "Huang et al. (2014), test 2",
+ "type": "Centrifuge, 100g, Shanghai clay",
+ "sources": [
+  "Huang, X., H. Huang, and D. Zhang. 2014. Proc. Inst. Civ. Eng. Geotech. Eng. 167 (1): 3-18 (geometry of tests 1-3, aluminium tube, hardening-soil parameters of the clay, effective rigidity ratios (Section 4.3), bending moments (Fig. 15), crown heave (Figs. 11(a) and 14(a)))."
+ ],
+ "excavation": {
+  "L": 10.0,
+  "B": 50.4,
+  "He": 11.0,
+  "stages": [
+   3.8,
+   7.1,
+   11.0
+  ],
+  "gamma": 17.21,
+  "e": 0.0
+ },
+ "tunnel": {
+  "D": 10.5,
+  "z0": 27.5,
+  "Ec": 72000000.0,
+  "t": 0.3,
+  "eta": 0.7,
+  "zeta": 0.17,
+  "EI_L_tube": 9000000000.0,
+  "EI_L": 1530000000.0
+ },
+ "soil": {
+  "nu": 0.35,
+  "hardening_soil": {
+   "E_ur_ref": 29400.0,
+   "p_ref": 100.0,
+   "c": 12.0,
+   "phi_deg": 27.0,
+   "m": 0.7
+  },
+  "k_HS": 1.0,
+  "gamma_w": 9.81,
+  "water_table": "ground surface",
+  "Es_by_stage": {
+   "3.8": 31072.088608073962,
+   "7.1": 30878.228012723932,
+   "11": 30518.673240139597
+  }
+ },
+ "derived": {
+  "alpha": 0.6435462388827996,
+  "psi": 0.0,
+  "eta": 0.7,
+  "k_HS": 1.0,
+  "longitudinal_input": {
+   "model": "displacement-input beam, Eqs. (29)-(31)",
+   "z_b_m": 64.0,
+   "z_b_rule": "reported rigid base or stiff stratum",
+   "source": "as Case 5"
+  }
+ },
+ "interface_check": {
+  "phi_deg": 27.0
+ },
+ "measured": [
+  "bending moment at the excavation center, five gauges at 0-180 deg, He = 3.8, 7.1 and 11 m (Fig. 15)",
+  "crown heave along the tunnel (test 1: three stages, Fig. 11(a); tests 1-3 at He = 11 m, Fig. 14(a))"
+ ],
+ "notes": {
+  "geometry": "pit 10 m along and 50.4 m across the tunnel, He = 11 m with strut levels at 3.8 and 7.1 m; tunnel axis 11, 16.5 and 22 m below the final base in tests 1-3; D = 10.5 m (105 mm model tube at 100g)",
+  "gamma": "17.21 kN/m3, unit weight used throughout the analysis",
+  "lining": "aluminium tube E = 72 GPa, t = 3 mm (0.3 m at 100g), joints simulated by incisions",
+  "eta": "ring rigidity ratio of the source, 0.70",
+  "zeta": "longitudinal rigidity ratio 0.17 of the source (Section 4.3), EI_L = zeta x EI_L_tube",
+  "EI_L_tube": "bending rigidity of the uncut tube, 72 GPa x pi/64 (10.5^4 - 9.9^4) = 9.0e9 kN m2 (rounded)",
+  "Es": "hardening-soil relation of the source, E_ur = E_ur_ref ((c cot phi + sigma3')/(c cot phi + p_ref))^m, evaluated around the ring at each stage (mean of the initial and post-excavation minor normal stress), times k_HS = 1; Es_by_stage documents the values used (kPa), recomputed by scripts/analysis/huang_tests.py",
+  "k_HS": "k_HS = 1: the hardening-soil relation of the source, unscaled (only alpha/Es is identified)",
+  "alpha": "derived jointly from the moments and crown heave of tests 1-3 (one alpha for Cases 5-7)",
+  "K0": "initial stress: water table at the surface, K0 = 1 - sin phi, gamma_w = 9.81 kN/m3",
+  "phi_deg": "friction angle of the hardening-soil parameters, used for K0 and the interface check"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2"
+}

@@ -1,0 +1,142 @@
+[
+ {
+  "case": 8,
+  "label": "Mao S",
+  "quantity": "crown dp x=0",
+  "measured": -55.0,
+  "full_slip": -59.979286965414786,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 8,
+  "label": "Mao S",
+  "quantity": "dDv x=0",
+  "measured": 7.4399999999999995,
+  "full_slip": 7.461672656417827,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 8,
+  "label": "Mao S",
+  "quantity": "dDv x=10",
+  "measured": 3.9999999999999996,
+  "full_slip": 5.496624608747406,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 9,
+  "label": "Li 2025 He=4",
+  "quantity": "a0",
+  "measured": -56.774999999999984,
+  "full_slip": -69.43096353567314,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 9,
+  "label": "Li 2025 He=4",
+  "quantity": "a2",
+  "measured": -18.549999999999994,
+  "full_slip": -34.98328298211857,
+  "no_slip": -10.340445773583859,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 9,
+  "label": "Li 2025 He=8",
+  "quantity": "a0",
+  "measured": -123.57499999999997,
+  "full_slip": -141.23849561259107,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 9,
+  "label": "Li 2025 He=8",
+  "quantity": "a2",
+  "measured": -29.124999999999986,
+  "full_slip": -75.78876877737002,
+  "no_slip": -22.815007328529518,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 9,
+  "label": "Li 2025 He=12",
+  "quantity": "a0",
+  "measured": -212.675,
+  "full_slip": -220.96514084950968,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 9,
+  "label": "Li 2025 He=12",
+  "quantity": "a2",
+  "measured": -56.625,
+  "full_slip": -123.6247448867934,
+  "no_slip": -38.25850502852966,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 10,
+  "label": "Cheng left",
+  "quantity": "a0",
+  "measured": -105.16875000000006,
+  "full_slip": -91.86641690880252,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 10,
+  "label": "Cheng left",
+  "quantity": "a2",
+  "measured": -40.97687046545208,
+  "full_slip": -77.47324815716154,
+  "no_slip": -26.494271392313316,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 10,
+  "label": "Cheng right",
+  "quantity": "a2",
+  "measured": -27.46329589162238,
+  "full_slip": -77.47324815716154,
+  "no_slip": -26.494271392313316,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 11,
+  "label": "Yao",
+  "quantity": "a0",
+  "measured": -71.00812500000005,
+  "full_slip": -70.67416128953073,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": false
+ },
+ {
+  "case": 11,
+  "label": "Yao",
+  "quantity": "a2",
+  "measured": -34.75267475976632,
+  "full_slip": -41.18315293265888,
+  "no_slip": 5.756206104781642,
+  "bedded": null,
+  "alpha_derived": false
+ }
+]

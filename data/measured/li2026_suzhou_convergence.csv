@@ -1,0 +1,13 @@
+# Source: Li, H., M. Huang, J. Yu, C. Zhang, Y. Li, and Y. Guo. 2026. Transp. Geotech. 66: 102448, Fig. 13 (p. 12):
+#   measured horizontal and vertical convergence of the south tunnel along its axis, Suzhou site.
+# Digitized from the vector drawing of the figure (marker centers; axis scale from the tick marks).
+# Prototype scale. Columns: x_m (distance along the tunnel from the pit centerline, m); dDh_mm (horizontal convergence, mm,
+#   closure negative); dDv_mm (vertical convergence, mm, elongation positive). The station x = 0.004 m is the pit center.
+x_m,dDh_mm,dDv_mm
+-17.995880369156126,-0.9388355123242444,0.2914213316159089
+-11.998440575978114,-1.5385809473484389,0.47111392783247763
+-6.000922066824776,-1.58876375022933,1.5606742804142208
+0.003980606321306368,-2.748805972383602,2.221104929825098
+6.001502143012154,-1.7488481555199673,1.1210212881706627
+11.999023679703,-0.7990731415372232,0.32105503467975427
+17.996463472881018,-0.5780393049286152,0.661305526464653

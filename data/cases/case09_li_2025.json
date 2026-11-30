@@ -1,0 +1,67 @@
+{
+ "case": 9,
+ "label": "Li et al. (2025)",
+ "type": "1g model, 1:40, loess-like material",
+ "sources": [
+  "Li, Z., S. Bai, J. Zheng, Y. Yu, and C. Zhu. 2025. The influence of foundation pit excavation on the surrounding soil pressure and deformation of existing shield tunnel in Xi'an loess stratum. Hazard Control Tunnelling Underground Eng. 7 (1): 35-47 (box and tunnel geometry, unit weight 20.73 kN/m3, cells; ring pressures Fig. 16 and Table 6)."
+ ],
+ "excavation": {
+  "L": 48.0,
+  "B": 20.0,
+  "He": 12.0,
+  "stages": [
+   4.0,
+   8.0,
+   12.0
+  ],
+  "gamma": 20.73,
+  "e": 0.0
+ },
+ "tunnel": {
+  "D": 6.0,
+  "z0": 19.0,
+  "t": 0.3,
+  "Ec": 34500000.0,
+  "eta": 0.45,
+  "length": 16.8
+ },
+ "soil": {
+  "Es": 10000.0,
+  "nu": 0.3,
+  "Es_range": [
+   5000.0,
+   20000.0
+  ]
+ },
+ "derived": {
+  "alpha": 1.0,
+  "psi": 0.0
+ },
+ "model_box": {
+  "prototype_box": [
+   48.0,
+   24.0,
+   32.0
+  ],
+  "fe_cases": {
+   "4": "li_He4_slip_exc",
+   "8": "li_He8_slip_exc",
+   "12": "li_He12_slip_exc"
+  },
+  "Ec": 15525000.0,
+  "note": "box 1.2 x 0.6 x 0.8 m at 1:40; pit over the full box length; rigid rough base 10 m below the invert, smooth walls; excavated soil removed"
+ },
+ "measured": [
+  "change in earth pressure at 8 cells around the ring for He = 4, 8, 12 m (B = 20 m), Fig. 16"
+ ],
+ "notes": {
+  "geometry": "box 1.2 x 0.6 x 0.8 m -> 48 x 24 x 32 m; pit B = 0.5 m -> 20 m across the tunnel over the box length (48 m); depth 0.1/0.2/0.3 m -> 4/8/12 m; tunnel D 150 mm -> 6 m, t 7.5 mm -> 0.3 m, 420 mm long -> 16.8 m, crown cover 16 m (axis 19 m)",
+  "gamma": "unit weight used by the source for the unloading, 20.73 kN/m3",
+  "Es": "model-material modulus not reported: 10 MPa assumed; 5 and 20 MPa as sensitivity",
+  "Ec": "34.5 GPa used (ABS segments 0.88 GPa x 40 -> 35 GPa)",
+  "eta": "0.45, segments tied with wire",
+  "model_box": "the model-box calculation multiplies the lining modulus by eta (Ec = 15.525 GPa for both K_0 and (EI)_r); the half-space calculation uses Ec = 34.5 GPa for K_0 and eta Ec t^3/12 for (EI)_r",
+  "alpha": "alpha = 1"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2"
+}

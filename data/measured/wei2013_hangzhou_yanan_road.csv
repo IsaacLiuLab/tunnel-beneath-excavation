@@ -1,0 +1,9 @@
+# Source: Wei, G. 2013. Rock Soil Mech. 34 (5): 1421-1428, Section 4 (p. 1426): Yan'an Road underpass in Hangzhou over the left
+#   line of Metro Line 1, increments relative to 20 April 2012 after the full excavation.
+# Heave: maximum additional heave 3.1 mm (Fig. 8; the cumulative maximum of Fig. 9 is 4.9 mm).
+# Horizontal convergence (springline): maximum additional value -4.6 mm (Fig. 10; -5.3 mm after the roof slab).
+# Values from the text; prototype scale. Columns: quantity (heave of the tunnel, upward positive; dDh horizontal convergence,
+#   closure negative); value_mm (mm).
+quantity,value_mm
+heave,3.1
+dDh,-4.6

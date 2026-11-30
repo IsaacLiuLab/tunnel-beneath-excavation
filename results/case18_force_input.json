@@ -1,0 +1,55 @@
+{
+ "runs": {
+  "case18": {
+   "axis_heave_force_mm": 12.685974622728164,
+   "axis_heave_mm": 10.89469970599945,
+   "rule": "ri20",
+   "z_b": 20.34877908530435,
+   "axis_heave_halfspace_mm": 73.3549186120546,
+   "k_D": 15959.890744188702,
+   "G_p": 148302.46913580247,
+   "full_slip": {
+    "dDv_mm": 12.82001787146191,
+    "dDh_mm": -12.634639370615327,
+    "ur_crown_mm": 6.68467475789557,
+    "Mmax": 192.0050506868933
+   },
+   "no_slip": {
+    "dDv_mm": 11.574428632649905,
+    "dDh_mm": -11.39376311303129,
+    "ur_crown_mm": 6.027663282543024,
+    "Mmax": 172.6780419261116
+   },
+   "bedded": {
+    "dDv_mm": 7.798474660323837,
+    "dDh_mm": -7.675376569053798,
+    "Mmax": 115.91704801812656,
+    "k_r": 2267.18758163648
+   },
+   "lambda": 4.315738007714178
+  }
+ },
+ "records": [
+  {
+   "case": 18,
+   "label": "Hangzhou",
+   "quantity": "axis heave",
+   "type": "heave",
+   "measured": 3.1,
+   "full_slip": 10.89469970599945,
+   "no_slip": null,
+   "bedded": null
+  },
+  {
+   "case": 18,
+   "label": "Hangzhou",
+   "quantity": "dDh",
+   "type": "convergence",
+   "measured": -4.6,
+   "full_slip": -12.634639370615327,
+   "no_slip": -11.39376311303129,
+   "bedded": -7.675376569053798
+  }
+ ],
+ "note": "Responses at alpha = 1 (mm); heave = force-input beam heave of the axis."
+}

@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+Thumbs.db
+# output of rerunning the finite element models
+fe/fe3d/output/
+fe/box/output/
+*.msh
+
+# editor and temporary files
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak

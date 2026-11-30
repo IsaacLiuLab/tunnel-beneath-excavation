@@ -1,0 +1,5 @@
+Record,Parameter,Interval or finding,Data used
+Zheng et al. (2010),alpha,0.42 to 0.76,all 11 values
+Zheng et al. (2010),E (MPa),51 to 140,all 11 values
+Zheng et al. (2010),wall factor beta,0.21 to 0.75,all 11 values
+Zheng et al. (2010),"alpha, E (MPa)",0.47 to 0.66; 42 to 137 (5 kPa scatter),earth pressure only

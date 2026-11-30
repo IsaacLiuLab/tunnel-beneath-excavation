@@ -1,0 +1,81 @@
+{
+ "_note": "Ground below the tunnel for the lower limit z_b of Eq. (31). rigid_base_depth: depth (m below the ground surface) of the rigid base of the model container or of the stiff stratum reported by the source (null: none reported). water_table_depth: m below the surface (null: dry). Unit weight: gamma of the case file unless layers [[bottom depth, gamma], ...] are given.",
+ "1": {
+  "rigid_base_depth": null,
+  "water_table_depth": null,
+  "source": "Zheng et al. (2010): dry sand; depth of the soil below the tunnel is not in the case file"
+ },
+ "2": {
+  "rigid_base_depth": null,
+  "water_table_depth": null,
+  "source": "as Case 1"
+ },
+ "3": {
+  "rigid_base_depth": 45.0,
+  "water_table_depth": null,
+  "source": "Ng et al. (2015): soil 750 mm deep at 60g = 45.0 m; Ng et al. (2013): invert 4.5D above the container base; dry sand"
+ },
+ "4": {
+  "rigid_base_depth": 45.0,
+  "water_table_depth": null,
+  "source": "as Case 3"
+ },
+ "5": {
+  "rigid_base_depth": 64.0,
+  "water_table_depth": 0.0,
+  "source": "Huang et al. (2014): three soil layers to 64 m below the surface (0-18, 18-48, 48-64 m); model box 700 mm high at 100g = 70 m; the model soil depth itself is not stated in the text extract (to be confirmed from Fig. 5(b) of the source)"
+ },
+ "6": {
+  "rigid_base_depth": 64.0,
+  "water_table_depth": 0.0,
+  "source": "as Case 5"
+ },
+ "7": {
+  "rigid_base_depth": 64.0,
+  "water_table_depth": 0.0,
+  "source": "as Case 5"
+ },
+ "12": {
+  "rigid_base_depth": 20.9,
+  "water_table_depth": 0.0,
+  "source": "Yin et al. (2023), Table 1: layer thicknesses 3.2 + 3.6 + 1.1 + 2.8 + 2.1 + 8.1 = 20.9 m to the top of the moderately weathered argillaceous siltstone (the column of average thicknesses sums to 33 m); water table not reported, taken at the surface as in the interface check"
+ },
+ "13": {
+  "rigid_base_depth": null,
+  "water_table_depth": 0.0,
+  "source": "no stiff stratum reported; water table at the surface (interface check)"
+ },
+ "14": {
+  "rigid_base_depth": 46.9,
+  "water_table_depth": 9.9,
+  "source": "Lo and Ramsay (1991): shale at El. 91.5 (ground El. 138.4), water table El. 128.5"
+ },
+ "17": {
+  "rigid_base_depth": 80.0,
+  "water_table_depth": 3.0,
+  "layers": [
+   [
+    5.1,
+    17.5
+   ],
+   [
+    23.0,
+    17.4
+   ],
+   [
+    56.1,
+    19.5
+   ],
+   [
+    80.0,
+    20.5
+   ]
+  ],
+  "source": "Meng et al. (2020, 2022): base of the strongly weathered granite at El. -76.3 (ground El. +3.7), water table El. +0.7, unit weights of the layers"
+ },
+ "18": {
+  "rigid_base_depth": null,
+  "water_table_depth": 0.0,
+  "source": "no stiff stratum reported; water table at the surface (interface check)"
+ }
+}

@@ -1,0 +1,15 @@
+# Source: Zheng, Wei, Peng, Diao, and Ng (2010), Physical modelling in geotechnics, 549-554, Fig. 3(b), Test A, section A (x = 3.2 m), final stage (He = 12 m).
+# Obtained: vertices of the vector polyline digitized from Fig. 3(b); the text values (crown -47.9 %, invert -29.0 %, right springline -10.5 %) agree.
+# Scale: prototype (80g). The closing point at 360 deg of the digitized polyline (same as 0 deg) is omitted.
+# theta_cw_from_crown_deg: angle of the pressure cell, clockwise from the crown as seen in the source figure (deg)
+# dsig_over_sige_pct: change in earth pressure divided by the unloading stress sigma_e = 180 kPa (percent)
+# dp_kPa: change in earth pressure, compression positive (kPa) = dsig_over_sige_pct x 1.8
+theta_cw_from_crown_deg,dsig_over_sige_pct,dp_kPa
+0.0,-47.92,-86.2
+45.0,-34.15,-61.5
+90.0,-10.56,-19.0
+135.1,-40.69,-73.3
+179.9,-29.06,-52.3
+224.9,-26.74,-48.1
+269.9,-8.08,-14.5
+315.0,-6.95,-12.5

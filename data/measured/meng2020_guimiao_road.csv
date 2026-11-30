@@ -1,0 +1,14 @@
+# Source: Meng, F.-Y., R.-P. Chen, H.-N. Wu, S.-W. Xie, and Y. Liu. 2020. Tunn. Undergr. Space Technol. 103: 103504,
+#   left line, section K2+784 of Shenzhen Metro Line 11 below the Guimiao Road excavation, end of excavation.
+# End of excavation: the 3rd soil layer was removed on 03/15-03/17/2018 and road structure construction began on 03/24/2018
+#   (Table 3 of the source), that is, day 0-7 of Fig. 12 and day 259-267 of Fig. 10(b).
+# Vertical convergence: Fig. 12(b), points before the road structure (day 0-7), digitized from the page rendered at 288 dpi
+#   (marker centers, +-0.2 mm); the text (p. 8) gives about 8.0-10.0 mm for K2+784 and K2+847 together.
+# Crown heave (point P4): Fig. 10(b), solid squares on day 259-267, digitized in the same way (+-0.2 mm); the crown
+#   rises to 17-19 mm after road structure construction began (day 268 onward), which is not used.
+# Not used: invert heave (P2) 9-10 mm; vertical convergence 11-15 mm after the road structure (consolidation).
+# Prototype scale. Columns: quantity (dDv vertical convergence, elongation positive; crown heave, upward positive);
+#   min_mm and max_mm (mm), the range read from the figure.
+quantity,min_mm,max_mm
+dDv,7.1,8.1
+crown heave,16.2,16.8

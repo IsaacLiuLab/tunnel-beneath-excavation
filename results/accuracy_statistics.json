@@ -1,0 +1,792 @@
+{
+ "rows": [
+  {
+   "case": 1,
+   "label": "Zheng et al. (2010), Test A",
+   "quantity": "a0",
+   "measured": -45.895808535047934,
+   "full_slip": -47.137540788166426,
+   "no_slip": -47.13764147025252,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 1,
+   "label": "Zheng et al. (2010), Test A",
+   "quantity": "a2",
+   "measured": -26.26567549813703,
+   "full_slip": -23.930345648091897,
+   "no_slip": 9.969761399171391,
+   "bedded": -0.19621774895134816,
+   "alpha_derived": true
+  },
+  {
+   "case": 1,
+   "label": "Zheng et al. (2010), Test A",
+   "quantity": "M2",
+   "measured": 81.925,
+   "full_slip": 74.29187345396856,
+   "no_slip": null,
+   "bedded": 45.497190231429514,
+   "alpha_derived": true
+  },
+  {
+   "case": 1,
+   "label": "Zheng et al. (2010), Test A, section D",
+   "quantity": "dDv He=3",
+   "measured": 1.0170160000000001,
+   "full_slip": 1.0271364362481232,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 1,
+   "label": "Zheng et al. (2010), Test A, section D",
+   "quantity": "dDv He=6",
+   "measured": 2.475484,
+   "full_slip": 2.2898139608699326,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 1,
+   "label": "Zheng et al. (2010), Test A, section D",
+   "quantity": "dDv He=9",
+   "measured": 4.224528,
+   "full_slip": 3.5694392882610755,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 1,
+   "label": "Zheng et al. (2010), Test A, section D",
+   "quantity": "dDv He=12",
+   "measured": 5.828284,
+   "full_slip": 4.848950953812917,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 2,
+   "label": "Zheng et al. (2010), Test B",
+   "quantity": "M2",
+   "measured": 102.0843431922839,
+   "full_slip": 62.819485986943434,
+   "no_slip": 53.51729256288396,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 3,
+   "label": "Ng et al. (2015), CD68",
+   "quantity": "dDv He=3",
+   "measured": 1.9632606199770382,
+   "full_slip": 2.471321379985556,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 3,
+   "label": "Ng et al. (2015), CD68",
+   "quantity": "dDv He=6",
+   "measured": 4.925373134328359,
+   "full_slip": 5.589995214392445,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 3,
+   "label": "Ng et al. (2015), CD68",
+   "quantity": "dDv He=9",
+   "measured": 7.990815154994259,
+   "full_slip": 8.68475658235,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 3,
+   "label": "Ng et al. (2015), CD68",
+   "quantity": "dDh He=3",
+   "measured": -2.721010332950631,
+   "full_slip": -2.394999989818619,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 3,
+   "label": "Ng et al. (2015), CD68",
+   "quantity": "dDh He=6",
+   "measured": -6.6819747416762345,
+   "full_slip": -5.421431966552293,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 3,
+   "label": "Ng et al. (2015), CD68",
+   "quantity": "dDh He=9",
+   "measured": -9.368541905855338,
+   "full_slip": -8.44884534572425,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 3,
+   "label": "Ng et al. (2015), CD68",
+   "quantity": "crown heave",
+   "measured": 6.694211965029744,
+   "full_slip": 13.943620585038499,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 4,
+   "label": "Ng et al. (2015), CD51",
+   "quantity": "dDv He=3",
+   "measured": 2.721010332950631,
+   "full_slip": 3.2710043305994674,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 4,
+   "label": "Ng et al. (2015), CD51",
+   "quantity": "dDv He=6",
+   "measured": 6.6819747416762345,
+   "full_slip": 7.3985898608461325,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 4,
+   "label": "Ng et al. (2015), CD51",
+   "quantity": "dDv He=9",
+   "measured": 9.988518943742825,
+   "full_slip": 11.496697684986339,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 4,
+   "label": "Ng et al. (2015), CD51",
+   "quantity": "dDh He=3",
+   "measured": -4.064293915040184,
+   "full_slip": -3.194686433381791,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 4,
+   "label": "Ng et al. (2015), CD51",
+   "quantity": "dDh He=6",
+   "measured": -8.09414466130884,
+   "full_slip": -7.231928341896189,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 4,
+   "label": "Ng et al. (2015), CD51",
+   "quantity": "dDh He=9",
+   "measured": -12.123995407577494,
+   "full_slip": -11.268144697807722,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 4,
+   "label": "Ng et al. (2015), CD51",
+   "quantity": "crown heave",
+   "measured": 7.86806510560921,
+   "full_slip": 19.594826477337012,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 5,
+   "label": "Huang et al. (2014), test 1",
+   "quantity": "M2",
+   "measured": 82.975,
+   "full_slip": 108.02609700614694,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 5,
+   "label": "Huang et al. (2014), test 1",
+   "quantity": "crown heave",
+   "measured": 31.06,
+   "full_slip": 28.020218491080477,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 6,
+   "label": "Huang et al. (2014), test 2",
+   "quantity": "M2",
+   "measured": 71.175,
+   "full_slip": 73.63572069339526,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 6,
+   "label": "Huang et al. (2014), test 2",
+   "quantity": "crown heave",
+   "measured": 21.0,
+   "full_slip": 19.477595905338838,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 7,
+   "label": "Huang et al. (2014), test 3",
+   "quantity": "M2",
+   "measured": 56.69999999999999,
+   "full_slip": 53.20685909059536,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 7,
+   "label": "Huang et al. (2014), test 3",
+   "quantity": "crown heave",
+   "measured": 14.98,
+   "full_slip": 13.839968039316915,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 8,
+   "label": "Mao S",
+   "quantity": "crown dp x=0",
+   "measured": -55.0,
+   "full_slip": -59.979286965414786,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 8,
+   "label": "Mao S",
+   "quantity": "dDv x=0",
+   "measured": 7.4399999999999995,
+   "full_slip": 7.461672656417827,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 8,
+   "label": "Mao S",
+   "quantity": "dDv x=10",
+   "measured": 3.9999999999999996,
+   "full_slip": 5.496624608747406,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 9,
+   "label": "Li 2025 He=4",
+   "quantity": "a0",
+   "measured": -56.774999999999984,
+   "full_slip": -69.43096353567314,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 9,
+   "label": "Li 2025 He=4",
+   "quantity": "a2",
+   "measured": -18.549999999999994,
+   "full_slip": -34.98328298211857,
+   "no_slip": -10.340445773583859,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 9,
+   "label": "Li 2025 He=8",
+   "quantity": "a0",
+   "measured": -123.57499999999997,
+   "full_slip": -141.23849561259107,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 9,
+   "label": "Li 2025 He=8",
+   "quantity": "a2",
+   "measured": -29.124999999999986,
+   "full_slip": -75.78876877737002,
+   "no_slip": -22.815007328529518,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 9,
+   "label": "Li 2025 He=12",
+   "quantity": "a0",
+   "measured": -212.675,
+   "full_slip": -220.96514084950968,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 9,
+   "label": "Li 2025 He=12",
+   "quantity": "a2",
+   "measured": -56.625,
+   "full_slip": -123.6247448867934,
+   "no_slip": -38.25850502852966,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 10,
+   "label": "Cheng left",
+   "quantity": "a0",
+   "measured": -105.16875000000006,
+   "full_slip": -91.86641690880252,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 10,
+   "label": "Cheng left",
+   "quantity": "a2",
+   "measured": -40.97687046545208,
+   "full_slip": -77.47324815716154,
+   "no_slip": -26.494271392313316,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 10,
+   "label": "Cheng right",
+   "quantity": "a2",
+   "measured": -27.46329589162238,
+   "full_slip": -77.47324815716154,
+   "no_slip": -26.494271392313316,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 11,
+   "label": "Yao",
+   "quantity": "a0",
+   "measured": -71.00812500000005,
+   "full_slip": -70.67416128953073,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 11,
+   "label": "Yao",
+   "quantity": "a2",
+   "measured": -34.75267475976632,
+   "full_slip": -41.18315293265888,
+   "no_slip": 5.756206104781642,
+   "bedded": null,
+   "alpha_derived": false
+  },
+  {
+   "case": 12,
+   "label": "Changsha, stage 1 (He = 1.5 m)",
+   "quantity": "crown heave",
+   "measured": 0.8831150205854277,
+   "full_slip": 0.859882365308159,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 12,
+   "label": "Changsha, stage 2 (He = 7.5 m)",
+   "quantity": "crown heave",
+   "measured": 4.196863292050591,
+   "full_slip": 4.0964532656972885,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 12,
+   "label": "Changsha, stage 3 (He = 10.5 m)",
+   "quantity": "crown heave",
+   "measured": 5.159412743722182,
+   "full_slip": 5.476784587341946,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 13,
+   "label": "Shanghai Bund",
+   "quantity": "axis heave",
+   "measured": 6.5,
+   "full_slip": 7.440078025477188,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 14,
+   "label": "York Mills SB",
+   "quantity": "dDv",
+   "measured": 4.0,
+   "full_slip": 4.1204821471434245,
+   "no_slip": 3.779525559494185,
+   "bedded": 2.200781816533206,
+   "alpha_derived": true
+  },
+  {
+   "case": 14,
+   "label": "York Mills SB",
+   "quantity": "dDh",
+   "measured": -3.2,
+   "full_slip": -3.217742380231715,
+   "no_slip": -2.8658116977734474,
+   "bedded": -1.4768021204659674,
+   "alpha_derived": true
+  },
+  {
+   "case": 14,
+   "label": "York Mills SB",
+   "quantity": "crown heave",
+   "measured": 15.0,
+   "full_slip": 16.98314733387369,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 14,
+   "label": "York Mills NB",
+   "quantity": "dDv",
+   "measured": 4.0,
+   "full_slip": 3.965566654917869,
+   "no_slip": 3.638404655475986,
+   "bedded": 2.1219075449496163,
+   "alpha_derived": true
+  },
+  {
+   "case": 14,
+   "label": "York Mills NB",
+   "quantity": "dDh",
+   "measured": -4.1,
+   "full_slip": -3.0259004053781258,
+   "no_slip": -2.6896152998172984,
+   "bedded": -1.372458749927798,
+   "alpha_derived": true
+  },
+  {
+   "case": 14,
+   "label": "York Mills NB",
+   "quantity": "crown heave",
+   "measured": 17.0,
+   "full_slip": 17.247228475511882,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 15,
+   "label": "Gangxia S2 left",
+   "quantity": "dDh",
+   "measured": -3.507112228808028,
+   "full_slip": -3.937671499516873,
+   "no_slip": -3.3125131107409485,
+   "bedded": -2.3807039098335405,
+   "alpha_derived": true
+  },
+  {
+   "case": 15,
+   "label": "Gangxia S2 right",
+   "quantity": "dDh",
+   "measured": -4.242535111838117,
+   "full_slip": -3.732035574853543,
+   "no_slip": -3.1390679846729457,
+   "bedded": -2.2560951287150055,
+   "alpha_derived": true
+  },
+  {
+   "case": 15,
+   "label": "Gangxia S4 left",
+   "quantity": "dDh",
+   "measured": -9.71355074336435,
+   "full_slip": -9.791249398801098,
+   "no_slip": -8.24216580421826,
+   "bedded": -5.9161591954774515,
+   "alpha_derived": true
+  },
+  {
+   "case": 15,
+   "label": "Gangxia S4 right",
+   "quantity": "dDh",
+   "measured": -9.40044755994698,
+   "full_slip": -9.442310621722756,
+   "no_slip": -7.951929732352072,
+   "bedded": -5.70440562004623,
+   "alpha_derived": true
+  },
+  {
+   "case": 16,
+   "label": "Suzhou",
+   "quantity": "dDh",
+   "measured": -2.748805972383602,
+   "full_slip": -2.3695432716801306,
+   "no_slip": -1.9794640264965546,
+   "bedded": -1.4024506088251303,
+   "alpha_derived": true
+  },
+  {
+   "case": 16,
+   "label": "Suzhou",
+   "quantity": "dDv",
+   "measured": 2.221104929825098,
+   "full_slip": 2.5766089901641056,
+   "no_slip": 2.1873582294011613,
+   "bedded": 1.5413543321459855,
+   "alpha_derived": true
+  },
+  {
+   "case": 17,
+   "label": "Shenzhen",
+   "quantity": "dDv",
+   "measured": 7.6,
+   "full_slip": 6.091287968939581,
+   "no_slip": 5.189778243421819,
+   "bedded": 3.7439749344598625,
+   "alpha_derived": true
+  },
+  {
+   "case": 17,
+   "label": "Shenzhen",
+   "quantity": "crown heave",
+   "measured": 16.5,
+   "full_slip": 20.586779124453475,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 18,
+   "label": "Hangzhou",
+   "quantity": "axis heave",
+   "measured": 3.1,
+   "full_slip": 3.50659791007882,
+   "no_slip": null,
+   "bedded": null,
+   "alpha_derived": true
+  },
+  {
+   "case": 18,
+   "label": "Hangzhou",
+   "quantity": "dDh",
+   "measured": -4.6,
+   "full_slip": -4.06661965976004,
+   "no_slip": -3.667227826214184,
+   "bedded": -2.4704177409580956,
+   "alpha_derived": true
+  }
+ ],
+ "derived": {
+  "cases": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "n": 47,
+  "within": 41,
+  "median": 1.0044533051760371,
+  "min": 0.7380244891166161,
+  "max": 2.49042505550287,
+  "by_group": {
+   "earth pressure": {
+    "n": 2,
+    "within": 2
+   },
+   "bending moment": {
+    "n": 4,
+    "within": 3
+   },
+   "convergence": {
+    "n": 28,
+    "within": 25
+   },
+   "heave": {
+    "n": 13,
+    "within": 11
+   }
+  },
+  "outside": [
+   [
+    3,
+    "dDv He=3",
+    1.259
+   ],
+   [
+    3,
+    "crown heave",
+    2.083
+   ],
+   [
+    4,
+    "dDh He=3",
+    0.786
+   ],
+   [
+    4,
+    "crown heave",
+    2.49
+   ],
+   [
+    5,
+    "M2",
+    1.302
+   ],
+   [
+    14,
+    "dDh",
+    0.738
+   ]
+  ]
+ },
+ "predicted": {
+  "cases": [
+   2,
+   8,
+   9,
+   10,
+   11
+  ],
+  "n": 15,
+  "within": 8,
+  "median": 1.185035489134126,
+  "min": 0.615368469076771,
+  "max": 2.820974163585172,
+  "by_group": {
+   "earth pressure": {
+    "n": 12,
+    "within": 7
+   },
+   "bending moment": {
+    "n": 1,
+    "within": 0
+   },
+   "convergence": {
+    "n": 2,
+    "within": 1
+   },
+   "heave": {
+    "n": 0,
+    "within": 0
+   }
+  },
+  "outside": [
+   [
+    2,
+    "M2",
+    0.615
+   ],
+   [
+    8,
+    "dDv x=10",
+    1.374
+   ],
+   [
+    9,
+    "a2",
+    1.886
+   ],
+   [
+    9,
+    "a2",
+    2.602
+   ],
+   [
+    9,
+    "a2",
+    2.183
+   ],
+   [
+    10,
+    "a2",
+    1.891
+   ],
+   [
+    10,
+    "a2",
+    2.821
+   ]
+  ]
+ },
+ "alpha": {
+  "1": 0.5775639731236811,
+  "3": 0.8950675919585096,
+  "4": 0.8974610637659808,
+  "5": 0.6435462388827996,
+  "6": 0.6435462388827996,
+  "7": 0.6435462388827996,
+  "12": 0.5063898363267096,
+  "13": 1.0,
+  "14": 0.7979999891241537,
+  "15": 0.8762313348729268,
+  "16": 0.8909105221423315,
+  "17": 0.2969180518909364,
+  "18": 0.3218627410306519
+ },
+ "derived_n_values": 47,
+ "derived_n_within_0p8_1p25": 41,
+ "derived_median_ratio": 1.0044533051760371,
+ "derived_n_cases": 13,
+ "predicted_n_values": 15,
+ "predicted_n_within_0p8_1p25": 8,
+ "alpha_centrifuge_min": 0.5775639731236811,
+ "alpha_centrifuge_max": 0.8974610637659808,
+ "alpha_field_min": 0.2969180518909364,
+ "alpha_field_max": 1.0,
+ "moment_change_no_slip_min_pct": 9.974408697203929,
+ "moment_change_no_slip_max_pct": 15.004333064785769
+}

@@ -1,0 +1,86 @@
+{
+ "case": 14,
+ "label": "Lo and Ramsay (1991), Toronto",
+ "type": "Field, glacial till",
+ "sources": [
+  "Lo, K. Y., and J. A. Ramsay. 1991. Tunn. Undergr. Space Technol. 6 (3): 287-297 (section A-A Fig. 8; unloading modulus Fig. 6; soil and lining Table 1; measured convergence Table 4).",
+  "Abdel-Meguid, M., R. K. Rowe, and K. Y. Lo. 2002. Int. J. Geomech. 2 (4): 447-469 (pit about 100 m by 70 m, p. 452; measured maximum heave, Table 2)."
+ ],
+ "elevations": {
+  "ground": 138.4,
+  "base": 129.6,
+  "axis": 125.0,
+  "rock": 91.5,
+  "water_table": 128.5
+ },
+ "excavation": {
+  "L": 100.0,
+  "B": 69.0,
+  "He": 8.8,
+  "gamma": 22.5,
+  "e": {
+   "SB": -10.9,
+   "NB": 1.5
+  }
+ },
+ "tunnel": {
+  "D": 5.2,
+  "z0": 13.4,
+  "twin": true,
+  "Ec": 100000000.0,
+  "EA": 3658000.0,
+  "EI_ring": 7143.0,
+  "t": 0.03658,
+  "eta": 1.0,
+  "EI_L": 23000000.0
+ },
+ "soil": {
+  "Es": 124861.11111111112,
+  "nu": 0.4,
+  "modulus_profile": {
+   "elevation": [
+    133.0,
+    128.5,
+    125.7,
+    118.5,
+    91.5
+   ],
+   "E": [
+    70000.0,
+    70000.0,
+    120000.0,
+    170000.0,
+    300000.0
+   ]
+  }
+ },
+ "derived": {
+  "alpha": 0.7979999891241537,
+  "psi": 0.0,
+  "longitudinal_input": {
+   "model": "displacement-input beam, Eqs. (29)-(31)",
+   "z_b_m": 46.9,
+   "z_b_rule": "reported rigid base or stiff stratum",
+   "source": "Lo and Ramsay (1991): shale at El. 91.5 (ground El. 138.4), water table El. 128.5"
+  }
+ },
+ "measured": [
+  "crown-invert extension 4 mm in both tunnels (Lo and Ramsay 1991, Table 4)",
+  "springline closure 2.9-3.5 mm (SB) and 3.8-4.4 mm (NB) (Lo and Ramsay 1991, Table 4)",
+  "maximum crown heave 15 mm (SB) and 17 mm (NB) (Abdel-Meguid et al. 2002, Table 2)"
+ ],
+ "notes": {
+  "geometry": "Section A-A of Lo and Ramsay (1991) Fig. 8: ground El. 138.4 at the section centerline (46.6 m above rock at the west edge, slope 0.0134), uniform base El. 129.6 (0.4 m below the floor level of Fig. 5), so He = 8.8 m; one rectangular pit 100 m along the tunnels x 69 m across (-29.8 to +39.2 m about the section centerline; Abdel-Meguid et al. 2002: 100 m by 70 m); local deeper parts and the station box not modeled.",
+  "e": "tunnel axes 6.2 m either side of the section centerline and the pit center 4.7 m east of it: e = -10.9 m (southbound, SB, west) and +1.5 m (northbound, NB, east); each tunnel is analyzed alone (twin-tunnel interaction ignored), at the section x = 0 through the pit center",
+  "z0": "axis El. 125.0 (Fig. 8): z0 = 138.4 - 125.0 = 13.4 m; shale (rock) at El. 91.5, 33.5 m below the axis",
+  "gamma": "saturated unit weight 22.5 kN/m3 (Table 1; text 22.6); the water table El. 128.5 lies below the base, so q = gamma He",
+  "nu": "0.4 (Table 1; laboratory 0.42)",
+  "Es": "unloading modulus profile 1 of Fig. 6 of Lo and Ramsay (1991) (break points digitized, elevations +-0.3 m), linear between break points; at the axis El. 125.0 it gives 124.86 MPa; the same profile is the E(z) of Eq. (31)",
+  "lining": "cast iron, 4.9 m internal diameter: EA = 3.658e6 kN/m, EI = 7.143e3 kN m2/m, Ec = 100 GPa (Table 1); t = EA/Ec carries the axial stiffness of Eq. (11); eta = 1; outer radius 2.6 m = 2.45 m plus a flange depth of about 0.15 m (assumed); EI_L (Table 1) is not used",
+  "bedded_ring": "Eq. (33) evaluated with an equivalent solid section of the same EA and (EI)_r (bedded_ring.equivalent_section)",
+  "heave": "crown heave = free-field heave of the axis above the shale (Eq. 31 with modulus profile 1) + full-slip radial displacement of the crown (Eq. 28)",
+  "monitoring": "monitoring began on 5 November 1987 after part of the excavation (Lo and Ramsay 1991, p. 292); the measured values may miss part of the deformation",
+  "alpha": "derived from the four convergence values and the two crown heaves (one equal weight per response type: convergence, heave)"
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI in kN m2 (EI_ring and EA per meter of tunnel)"
+}

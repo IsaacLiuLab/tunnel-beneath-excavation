@@ -1,0 +1,60 @@
+{
+ "case": 18,
+ "label": "Wei (2013) and Huang et al. (2022), Hangzhou",
+ "type": "Field, uplift piles and cement-soil block",
+ "sources": [
+  "Wei, G. 2013. Rock Soil Mech. 34 (5): 1421-1428 (excavation, measured heave and horizontal convergence, Fig. 10).",
+  "Huang, S., Z. Chen, Y. Xie, and Z. Lin. 2022. Tunn. Undergr. Space Technol. 122: 104342 (weighted soil modulus, (EI)_L)."
+ ],
+ "excavation": {
+  "L": 11.4,
+  "B": 14.83,
+  "He": 8.2,
+  "gamma": 18.4,
+  "e": 0.0
+ },
+ "tunnel": {
+  "D": 6.2,
+  "z0": 15.2,
+  "EI_L": 110000000.0,
+  "Ec": 34500000.0,
+  "t": 0.35,
+  "eta": 0.7
+ },
+ "soil": {
+  "Es": 12500.0,
+  "nu": 0.35,
+  "Es_range": [
+   8000.0,
+   20000.0
+  ]
+ },
+ "derived": {
+  "alpha": 0.3218627410306519,
+  "psi": 0.0,
+  "longitudinal_input": {
+   "model": "displacement-input beam, Eqs. (29)-(31)",
+   "z_b_m": 20.34877908530435,
+   "z_b_rule": "depth where the stress relief at alpha = 1 is 20% of the initial effective overburden stress",
+   "source": "no stiff stratum reported; water table at the surface (interface check)"
+  }
+ },
+ "measured": [
+  "heave of the tunnel 3.1 mm",
+  "horizontal convergence -4.6 mm"
+ ],
+ "notes": {
+  "Es": "weighted modulus of Huang et al. (2022), Table 1 note e",
+  "ring": "lining properties not reported: Ec = 34.5 GPa, t = 0.35 m, eta = 0.7",
+  "alpha": "derived from the measured horizontal convergence and heave (one equal weight per response type)",
+  "e": "tunnel under the excavation center",
+  "uplift_piles": "Wei (2013), p. 1425 and Fig. 6: bored uplift piles 0.8 m in diameter, 40 m long, at 2.0 m along the tunnel on both sides, tied to the base slab (portal frame); cement-soil mixing piles improved the soil below and above the pit base. Used only for the pile force of Section 3.4."
+ },
+ "units": "kN, m, kPa; moduli Es and Ec in kPa; EI_L in kN m2",
+ "uplift_piles": {
+  "diameter": 0.8,
+  "length": 40.0,
+  "spacing": 2.0,
+  "rows": 2
+ }
+}

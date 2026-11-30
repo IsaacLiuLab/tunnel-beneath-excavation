@@ -1,0 +1,15 @@
+# Source: Lo, K. Y., and J. A. Ramsay. 1991. Tunn. Undergr. Space Technol. 6 (3): 287-297, Table 4 (p. 294, rings 94-107):
+#   crown-invert extension and springline closure of the southbound (SB) and northbound (NB) cast-iron tunnels at York Mills.
+# Maximum heave: Abdel-Meguid, M., R. K. Rowe, and K. Y. Lo. 2002. Int. J. Geomech. 2 (4): 447-469, Table 2
+#   (Lo and Ramsay 1991, Table 5, gives 15 mm for SB from field deflections). Heave measured by levelling of the crown.
+# Values read from the tables; prototype scale. Monitoring began on 5 November 1987 after part of the excavation (L&R p. 292).
+# Columns: tunnel (SB = southbound, west; NB = northbound, east); quantity (dDv vertical convergence, elongation positive;
+#   dDh horizontal convergence, closure negative; crown heave, upward positive); min_mm and max_mm (mm), the reported range
+#   (equal when a single value is reported).
+tunnel,quantity,min_mm,max_mm
+SB,dDv,4.0,4.0
+SB,dDh,-3.5,-2.9
+SB,crown heave,15.0,15.0
+NB,dDv,4.0,4.0
+NB,dDh,-4.4,-3.8
+NB,crown heave,17.0,17.0

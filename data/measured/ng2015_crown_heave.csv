@@ -1,0 +1,21 @@
+# Source: Ng, Shi, Masin, Sun, and Lei (2015), Can. Geotech. J. 52 (11): 1811-1829, Fig. 5, crown heave along the tunnel at the final stage (He = 9 m).
+# Obtained: marker centers digitized from Fig. 5 (uncertainty about 0.1 m in x and 0.15 mm in heave); x set to the nominal instrument spacing of 60 mm at 60g (3.6 m).
+# Scale: prototype (60g). The near-zero end points at 21.6 m of both tests share one marker in the figure.
+# test: CD68 or CD51
+# x_m: distance from the excavation center along the tunnel (m)
+# normalized_heave_pct: crown heave divided by the final excavation depth 9 m (percent)
+# crown_heave_mm: crown heave, upward positive (mm)
+test,x_m,normalized_heave_pct,crown_heave_mm
+CD51,0.0,0.08742294561788011,7.86806510560921
+CD51,3.6,0.07858749187158307,7.072874268442476
+CD51,7.2,0.06540443390091763,5.886399051082587
+CD51,10.8,0.0377761102815443,3.3998499253389873
+CD51,14.4,0.02094667457431182,1.8852007116880638
+CD51,18.0,0.010428277257291521,0.9385449531562369
+CD51,21.6,0.00019037053539176785,0.017133348185259106
+CD68,3.6,0.07438013294477494,6.694211965029744
+CD68,7.2,0.059654376700946525,5.368893903085187
+CD68,10.8,0.03258703427181428,2.9328330844632853
+CD68,14.4,0.015477107969461265,1.3929397172515139
+CD68,18.0,0.0056599371402423215,0.5093943426218089
+CD68,21.6,0.00019037053539176785,0.017133348185259106

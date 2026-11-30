@@ -1,0 +1,20 @@
+# Source: Ng, Shi, Masin, Sun, and Lei (2015), Can. Geotech. J. 52 (11): 1811-1829, Fig. 8, tests CD68 and CD51, tunnel section at the excavation center.
+# Obtained: digitized from Fig. 8 (digitization uncertainty about 0.005 % of D). The calculations use the nominal stages He = 3, 6, 9 m.
+# Scale: prototype (60g); D = 6 m.
+# test: CD68 or CD51
+# quantity: dDv (vertical diameter change, elongation positive) or dDh (horizontal diameter change, elongation positive)
+# He_m: excavation depth of the reading (m)
+# value_pct_of_D: diameter change divided by D (percent)
+test,quantity,He_m,value_pct_of_D
+CD68,dDv,3.1,0.032721010332950634
+CD68,dDv,6.2,0.08208955223880597
+CD68,dDv,9,0.13318025258323765
+CD68,dDh,3.1,-0.04535017221584386
+CD68,dDh,6.2,-0.1113662456946039
+CD68,dDh,9,-0.15614236509758897
+CD51,dDv,3.1,0.04535017221584386
+CD51,dDv,6.2,0.1113662456946039
+CD51,dDv,9,0.16647531572904709
+CD51,dDh,3.1,-0.0677382319173364
+CD51,dDh,6.2,-0.134902411021814
+CD51,dDh,9,-0.2020665901262916

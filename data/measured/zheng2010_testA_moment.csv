@@ -1,0 +1,15 @@
+# Source: Zheng, Wei, Peng, Diao, and Ng (2010), Physical modelling in geotechnics, 549-554, Fig. 3(a), Test A, section A (x = 3.2 m), final stage (He = 12 m).
+# Obtained: vector markers digitized from Fig. 3(a). The closing point at 360 deg (same as 0 deg) is omitted.
+# Scale: prototype; dM = dM/Mc x Mc with Mc = 0.405 kN m/m (model) x 80^2 = 2592 kN m/m.
+# theta_cw_from_crown_deg: angle of the strain gauge, clockwise from the crown (deg)
+# dM_over_Mc_pct: change in bending moment divided by Mc (percent)
+# dM_kNm_per_m: change in bending moment per unit tunnel length, positive for outer-fiber tension (kN m/m)
+theta_cw_from_crown_deg,dM_over_Mc_pct,dM_kNm_per_m
+0,2.976,77.1
+45,-0.284,-7.4
+90,-1.851,-48.0
+135,0.591,15.3
+180,3.293,85.3
+225,-0.253,-6.6
+270,-4.527,-117.3
+315,-0.131,-3.4

@@ -1,0 +1,16 @@
+{
+ "paper_items": "Appendix A, Effect of the ground below the tunnel",
+ "EI_L_kNm2": 656339180.993489,
+ "k_D_kN_per_m2": 33864.11329970589,
+ "G_p_kN": 346153.8461538461,
+ "free_field_heave_mm": 121.58127717182784,
+ "force_input_heave_mm": 17.624055641934316,
+ "force_input_a1_kPa": -10.058320432690445,
+ "displacement_input_heave_mm": 112.24679091779574,
+ "displacement_input_a1_kPa": -34.36155849828074,
+ "fe_heave_mm": 115.03886739171787,
+ "fe_a1_kPa": -33.6908011559566,
+ "displacement_input_over_fe_heave": 0.9757292770936725,
+ "displacement_input_over_fe_a1": 1.0199092131771865,
+ "runtime_s": 0.7525806427001953
+}

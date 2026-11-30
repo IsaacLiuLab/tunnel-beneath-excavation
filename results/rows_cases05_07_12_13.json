@@ -1,0 +1,102 @@
+[
+ {
+  "case": 5,
+  "label": "Huang et al. (2014), test 1",
+  "quantity": "M2",
+  "measured": 82.975,
+  "full_slip": 108.02609700614694,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 5,
+  "label": "Huang et al. (2014), test 1",
+  "quantity": "crown heave",
+  "measured": 31.06,
+  "full_slip": 28.020218491080477,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 6,
+  "label": "Huang et al. (2014), test 2",
+  "quantity": "M2",
+  "measured": 71.175,
+  "full_slip": 73.63572069339526,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 6,
+  "label": "Huang et al. (2014), test 2",
+  "quantity": "crown heave",
+  "measured": 21.0,
+  "full_slip": 19.477595905338838,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 7,
+  "label": "Huang et al. (2014), test 3",
+  "quantity": "M2",
+  "measured": 56.69999999999999,
+  "full_slip": 53.20685909059536,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 7,
+  "label": "Huang et al. (2014), test 3",
+  "quantity": "crown heave",
+  "measured": 14.98,
+  "full_slip": 13.839968039316915,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 12,
+  "label": "Changsha, stage 1 (He = 1.5 m)",
+  "quantity": "crown heave",
+  "measured": 0.8831150205854277,
+  "full_slip": 0.859882365308159,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 12,
+  "label": "Changsha, stage 2 (He = 7.5 m)",
+  "quantity": "crown heave",
+  "measured": 4.196863292050591,
+  "full_slip": 4.0964532656972885,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 12,
+  "label": "Changsha, stage 3 (He = 10.5 m)",
+  "quantity": "crown heave",
+  "measured": 5.159412743722182,
+  "full_slip": 5.476784587341946,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 13,
+  "label": "Shanghai Bund",
+  "quantity": "axis heave",
+  "measured": 6.5,
+  "full_slip": 7.440078025477188,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ }
+]

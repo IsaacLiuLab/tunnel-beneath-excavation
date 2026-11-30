@@ -1,0 +1,162 @@
+[
+ {
+  "case": 14,
+  "label": "York Mills SB",
+  "quantity": "dDv",
+  "measured": 4.0,
+  "full_slip": 4.1204821471434245,
+  "no_slip": 3.779525559494185,
+  "bedded": 2.200781816533206,
+  "alpha_derived": true
+ },
+ {
+  "case": 14,
+  "label": "York Mills SB",
+  "quantity": "dDh",
+  "measured": -3.2,
+  "full_slip": -3.217742380231715,
+  "no_slip": -2.8658116977734474,
+  "bedded": -1.4768021204659674,
+  "alpha_derived": true
+ },
+ {
+  "case": 14,
+  "label": "York Mills SB",
+  "quantity": "crown heave",
+  "measured": 15.0,
+  "full_slip": 16.98314733387369,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 14,
+  "label": "York Mills NB",
+  "quantity": "dDv",
+  "measured": 4.0,
+  "full_slip": 3.965566654917869,
+  "no_slip": 3.638404655475986,
+  "bedded": 2.1219075449496163,
+  "alpha_derived": true
+ },
+ {
+  "case": 14,
+  "label": "York Mills NB",
+  "quantity": "dDh",
+  "measured": -4.1,
+  "full_slip": -3.0259004053781258,
+  "no_slip": -2.6896152998172984,
+  "bedded": -1.372458749927798,
+  "alpha_derived": true
+ },
+ {
+  "case": 14,
+  "label": "York Mills NB",
+  "quantity": "crown heave",
+  "measured": 17.0,
+  "full_slip": 17.247228475511882,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 15,
+  "label": "Gangxia S2 left",
+  "quantity": "dDh",
+  "measured": -3.507112228808028,
+  "full_slip": -3.937671499516873,
+  "no_slip": -3.3125131107409485,
+  "bedded": -2.3807039098335405,
+  "alpha_derived": true
+ },
+ {
+  "case": 15,
+  "label": "Gangxia S2 right",
+  "quantity": "dDh",
+  "measured": -4.242535111838117,
+  "full_slip": -3.732035574853543,
+  "no_slip": -3.1390679846729457,
+  "bedded": -2.2560951287150055,
+  "alpha_derived": true
+ },
+ {
+  "case": 15,
+  "label": "Gangxia S4 left",
+  "quantity": "dDh",
+  "measured": -9.71355074336435,
+  "full_slip": -9.791249398801098,
+  "no_slip": -8.24216580421826,
+  "bedded": -5.9161591954774515,
+  "alpha_derived": true
+ },
+ {
+  "case": 15,
+  "label": "Gangxia S4 right",
+  "quantity": "dDh",
+  "measured": -9.40044755994698,
+  "full_slip": -9.442310621722756,
+  "no_slip": -7.951929732352072,
+  "bedded": -5.70440562004623,
+  "alpha_derived": true
+ },
+ {
+  "case": 16,
+  "label": "Suzhou",
+  "quantity": "dDh",
+  "measured": -2.748805972383602,
+  "full_slip": -2.3695432716801306,
+  "no_slip": -1.9794640264965546,
+  "bedded": -1.4024506088251303,
+  "alpha_derived": true
+ },
+ {
+  "case": 16,
+  "label": "Suzhou",
+  "quantity": "dDv",
+  "measured": 2.221104929825098,
+  "full_slip": 2.5766089901641056,
+  "no_slip": 2.1873582294011613,
+  "bedded": 1.5413543321459855,
+  "alpha_derived": true
+ },
+ {
+  "case": 17,
+  "label": "Shenzhen",
+  "quantity": "dDv",
+  "measured": 7.6,
+  "full_slip": 6.091287968939581,
+  "no_slip": 5.189778243421819,
+  "bedded": 3.7439749344598625,
+  "alpha_derived": true
+ },
+ {
+  "case": 17,
+  "label": "Shenzhen",
+  "quantity": "crown heave",
+  "measured": 16.5,
+  "full_slip": 20.586779124453475,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 18,
+  "label": "Hangzhou",
+  "quantity": "axis heave",
+  "measured": 3.1,
+  "full_slip": 3.50659791007882,
+  "no_slip": null,
+  "bedded": null,
+  "alpha_derived": true
+ },
+ {
+  "case": 18,
+  "label": "Hangzhou",
+  "quantity": "dDh",
+  "measured": -4.6,
+  "full_slip": -4.06661965976004,
+  "no_slip": -3.667227826214184,
+  "bedded": -2.4704177409580956,
+  "alpha_derived": true
+ }
+]
